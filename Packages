@@ -73,22 +73,6 @@ Name: Choicy-Whitelist
 
 Package: com.crctdd.cranedd
 Version: 0.0.1
-Architecture: iphoneos-arm64
-Maintainer: crctdd
-Installed-Size: 240
-Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0), com.opa334.crane
-Filename: ./debs/com.crctdd.cranedd_0.0.1_iphoneos-arm64.deb
-Size: 24740
-MD5sum: d89ba41994808e651f59d83a78dcb5f9
-SHA1: 56b45a2da32805a869de8cf3a7b71a8054bdd554
-SHA256: 7e1554a03090e012ebfad1eb64756267d9f61eb82b1811cd0cd903bc99787ee3
-Section: Tweaks
-Description: 下拉桌面图标弹出多开应用容器，无设置项。(支持iOS 15-17)
-Author: crctdd
-Name: Crane Drop Down
-
-Package: com.crctdd.cranedd
-Version: 0.0.1
 Architecture: iphoneos-arm64e
 Maintainer: crctdd
 Installed-Size: 112
@@ -98,6 +82,22 @@ Size: 17570
 MD5sum: 1d778532a27627292e12c47967713f30
 SHA1: 15cb2b15636b8879bd355ed11ccd089b089ecb14
 SHA256: 30214bc08a60d25ca885d9076019b5602e3d99b7b5cea31fdd712a323f6b4258
+Section: Tweaks
+Description: 下拉桌面图标弹出多开应用容器，无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: Crane Drop Down
+
+Package: com.crctdd.cranedd
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 240
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0), com.opa334.crane
+Filename: ./debs/com.crctdd.cranedd_0.0.1_iphoneos-arm64.deb
+Size: 24740
+MD5sum: d89ba41994808e651f59d83a78dcb5f9
+SHA1: 56b45a2da32805a869de8cf3a7b71a8054bdd554
+SHA256: 7e1554a03090e012ebfad1eb64756267d9f61eb82b1811cd0cd903bc99787ee3
 Section: Tweaks
 Description: 下拉桌面图标弹出多开应用容器，无设置项。(支持iOS 15-17)
 Author: crctdd
@@ -137,23 +137,6 @@ Name: 快速清除通话短信记录
 
 Package: com.crctdd.memtrim
 Version: 0.0.2
-Architecture: iphoneos-arm64
-Maintainer: crctdd
-Installed-Size: 820
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
-Filename: ./debs/com.crctdd.memtrim_0.0.2_iphoneos-arm64.deb
-Size: 125198
-MD5sum: 37a2f6b78bad2d98266bd577b816aa97
-SHA1: 832c2a0d172b83fe1cc49b2bcfa25950d4080738
-SHA256: 24d6babe21eceacfffd06c4c26bb36e5f9077408f12b22cd8e53c5fd5baf1db5
-Section: Tweaks
-Homepage: https://crctdd.github.io/repo/
-Description: 优化并释放部分运行内存。(支持iOS 15-17)
-Author: crctdd
-Name: MemTrim
-
-Package: com.crctdd.memtrim
-Version: 0.0.2
 Architecture: iphoneos-arm64e
 Maintainer: crctdd
 Installed-Size: 388
@@ -169,21 +152,22 @@ Description: 优化并释放部分运行内存。(支持iOS 15-17)
 Author: crctdd
 Name: MemTrim
 
-Package: com.crctdd.mobileslideshowhook
-Version: 0.0.5
+Package: com.crctdd.memtrim
+Version: 0.0.2
 Architecture: iphoneos-arm64
 Maintainer: crctdd
-Installed-Size: 240
-Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
-Filename: ./debs/com.crctdd.mobileslideshowhook_0.0.5_iphoneos-arm64.deb
-Size: 31942
-MD5sum: a4a2d353e1cd54c54f184791ee41010b
-SHA1: 10232b15eb7eb151db4edc00e68b21824f123e39
-SHA256: 667d5cbd95e85af20b743c3ef9d14f0d2db42f1b79734e9ce518d9cd76a16436
+Installed-Size: 820
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.memtrim_0.0.2_iphoneos-arm64.deb
+Size: 125198
+MD5sum: 37a2f6b78bad2d98266bd577b816aa97
+SHA1: 832c2a0d172b83fe1cc49b2bcfa25950d4080738
+SHA256: 24d6babe21eceacfffd06c4c26bb36e5f9077408f12b22cd8e53c5fd5baf1db5
 Section: Tweaks
-Description: 系统相册增加视频进度条 (支持iOS 15-17)
+Homepage: https://crctdd.github.io/repo/
+Description: 优化并释放部分运行内存。(支持iOS 15-17)
 Author: crctdd
-Name: 系统相册视频进度条
+Name: MemTrim
 
 Package: com.crctdd.mobileslideshowhook
 Version: 0.0.5
@@ -201,21 +185,21 @@ Description: 系统相册增加视频进度条 (支持iOS 15-17)
 Author: crctdd
 Name: 系统相册视频进度条
 
-Package: com.crctdd.shorbar
-Version: 1.0.0
-Architecture: iphoneos-arm64e
+Package: com.crctdd.mobileslideshowhook
+Version: 0.0.5
+Architecture: iphoneos-arm64
 Maintainer: crctdd
-Installed-Size: 460
-Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.crctdd.shorbar_1.0.0_iphoneos-arm64e.deb
-Size: 60046
-MD5sum: 367482414172b3319da2dd4fac10ea97
-SHA1: de8812ddcb958c790e53458edc8531bfa6336ddb
-SHA256: 082ab776f55c41cd319c4d1b51f50bdf1ab94b55b6c820b9786773c14da03192
+Installed-Size: 240
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.mobileslideshowhook_0.0.5_iphoneos-arm64.deb
+Size: 31942
+MD5sum: a4a2d353e1cd54c54f184791ee41010b
+SHA1: 10232b15eb7eb151db4edc00e68b21824f123e39
+SHA256: 667d5cbd95e85af20b743c3ef9d14f0d2db42f1b79734e9ce518d9cd76a16436
 Section: Tweaks
-Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
+Description: 系统相册增加视频进度条 (支持iOS 15-17)
 Author: crctdd
-Name: ShortBar
+Name: 系统相册视频进度条
 
 Package: com.crctdd.shorbar
 Version: 1.0.0
@@ -234,16 +218,16 @@ Author: crctdd
 Name: ShortBar
 
 Package: com.crctdd.shorbar
-Version: 1.0.1
+Version: 1.0.0
 Architecture: iphoneos-arm64e
 Maintainer: crctdd
-Installed-Size: 560
+Installed-Size: 460
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.crctdd.shorbar_1.0.1_iphoneos-arm64e.deb
-Size: 87274
-MD5sum: 312eec5e5b2c7b5db8cb70937a7bc460
-SHA1: 8f44b7c4733ab03394511531680dfc8ff052cf72
-SHA256: 810684faad35479a6a000a96f603d58d79ebcef5338f07179cdd25b8872bc8a5
+Filename: ./debs/com.crctdd.shorbar_1.0.0_iphoneos-arm64e.deb
+Size: 60046
+MD5sum: 367482414172b3319da2dd4fac10ea97
+SHA1: de8812ddcb958c790e53458edc8531bfa6336ddb
+SHA256: 082ab776f55c41cd319c4d1b51f50bdf1ab94b55b6c820b9786773c14da03192
 Section: Tweaks
 Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
 Author: crctdd
@@ -266,16 +250,16 @@ Author: crctdd
 Name: ShortBar
 
 Package: com.crctdd.shorbar
-Version: 1.0.2
-Architecture: iphoneos-arm64
+Version: 1.0.1
+Architecture: iphoneos-arm64e
 Maintainer: crctdd
 Installed-Size: 560
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.crctdd.shorbar_1.0.2_iphoneos-arm64.deb
-Size: 88532
-MD5sum: 26325dd1c67a53e5899b526ea5024c09
-SHA1: 1b9b416115384424aecf54228580f42d65a563c9
-SHA256: 0ab28c7f9e34431e3832d926f9250c2a5909e565ba42c5ead4ee89a855e20529
+Filename: ./debs/com.crctdd.shorbar_1.0.1_iphoneos-arm64e.deb
+Size: 87274
+MD5sum: 312eec5e5b2c7b5db8cb70937a7bc460
+SHA1: 8f44b7c4733ab03394511531680dfc8ff052cf72
+SHA256: 810684faad35479a6a000a96f603d58d79ebcef5338f07179cdd25b8872bc8a5
 Section: Tweaks
 Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
 Author: crctdd
@@ -297,21 +281,21 @@ Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
 Author: crctdd
 Name: ShortBar
 
-Package: com.crctdd.stayalivelite
-Version: 0.3.8
-Architecture: iphoneos-arm64e
+Package: com.crctdd.shorbar
+Version: 1.0.2
+Architecture: iphoneos-arm64
 Maintainer: crctdd
-Installed-Size: 948
-Depends: firmware (>= 15.0), firmware (<< 17.4), preferenceloader, com.opa334.ccsupport
-Filename: ./debs/com.crctdd.stayalivelite_0.3.8_iphoneos-arm64e.deb
-Size: 158064
-MD5sum: d606ce58e2f46236f6c65fb89ba6ff2d
-SHA1: 969435006553cbe67728a10fdb23111e0f17817d
-SHA256: 0f0499b0fa7e5f2caf0c31b17857225f792af17f5fbcd7f044a22f1c755e6f8f
+Installed-Size: 560
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.shorbar_1.0.2_iphoneos-arm64.deb
+Size: 88532
+MD5sum: 26325dd1c67a53e5899b526ea5024c09
+SHA1: 1b9b416115384424aecf54228580f42d65a563c9
+SHA256: 0ab28c7f9e34431e3832d926f9250c2a5909e565ba42c5ead4ee89a855e20529
 Section: Tweaks
-Description: 轻量后台守护插件，支持多种运行方式与任务角色性能控制，让app后台运行更稳定。(支持ios15-17)
+Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
 Author: crctdd
-Name: StayAlive Lite
+Name: ShortBar
 
 Package: com.crctdd.stayalivelite
 Version: 0.3.8
@@ -330,16 +314,16 @@ Author: crctdd
 Name: StayAlive Lite
 
 Package: com.crctdd.stayalivelite
-Version: 0.3.9
-Architecture: iphoneos-arm64
+Version: 0.3.8
+Architecture: iphoneos-arm64e
 Maintainer: crctdd
-Installed-Size: 1928
+Installed-Size: 948
 Depends: firmware (>= 15.0), firmware (<< 17.4), preferenceloader, com.opa334.ccsupport
-Filename: ./debs/com.crctdd.stayalivelite_0.3.9_iphoneos-arm64.deb
-Size: 236694
-MD5sum: 76c1bccdb7f1396422d85f37c8c24b85
-SHA1: 8139c6a7c37386ed6e75da7af5323a52f361880d
-SHA256: bb03ef3028ef1e6423de392e924e79125c0aef9ac4afd90fc3aaef0c87ffaa84
+Filename: ./debs/com.crctdd.stayalivelite_0.3.8_iphoneos-arm64e.deb
+Size: 158064
+MD5sum: d606ce58e2f46236f6c65fb89ba6ff2d
+SHA1: 969435006553cbe67728a10fdb23111e0f17817d
+SHA256: 0f0499b0fa7e5f2caf0c31b17857225f792af17f5fbcd7f044a22f1c755e6f8f
 Section: Tweaks
 Description: 轻量后台守护插件，支持多种运行方式与任务角色性能控制，让app后台运行更稳定。(支持ios15-17)
 Author: crctdd
@@ -362,16 +346,16 @@ Author: crctdd
 Name: StayAlive Lite
 
 Package: com.crctdd.stayalivelite
-Version: 0.4.0
+Version: 0.3.9
 Architecture: iphoneos-arm64
 Maintainer: crctdd
-Installed-Size: 1944
+Installed-Size: 1928
 Depends: firmware (>= 15.0), firmware (<< 17.4), preferenceloader, com.opa334.ccsupport
-Filename: ./debs/com.crctdd.stayalivelite_0.4.0_iphoneos-arm64.deb
-Size: 239908
-MD5sum: f512beaebcd9ed88bca98b2459c61ef2
-SHA1: 1acac69fc1f0ccadcd93a55fe44920396352f9a1
-SHA256: ca55a795340ecdbde911e2be4e35abacb20f91d96408b72d1ec75e7eac84b7b1
+Filename: ./debs/com.crctdd.stayalivelite_0.3.9_iphoneos-arm64.deb
+Size: 236694
+MD5sum: 76c1bccdb7f1396422d85f37c8c24b85
+SHA1: 8139c6a7c37386ed6e75da7af5323a52f361880d
+SHA256: bb03ef3028ef1e6423de392e924e79125c0aef9ac4afd90fc3aaef0c87ffaa84
 Section: Tweaks
 Description: 轻量后台守护插件，支持多种运行方式与任务角色性能控制，让app后台运行更稳定。(支持ios15-17)
 Author: crctdd
@@ -388,6 +372,22 @@ Size: 162052
 MD5sum: 9917ecc2e7b82d01c0a7a2b16b38c10b
 SHA1: 1cd7634986c1ef854283d1cde276cd1addf1dfde
 SHA256: 7176bff7e391fe048c4ba218afa4237f1965561117e1e9f2718e3d0bf25ebd71
+Section: Tweaks
+Description: 轻量后台守护插件，支持多种运行方式与任务角色性能控制，让app后台运行更稳定。(支持ios15-17)
+Author: crctdd
+Name: StayAlive Lite
+
+Package: com.crctdd.stayalivelite
+Version: 0.4.0
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 1944
+Depends: firmware (>= 15.0), firmware (<< 17.4), preferenceloader, com.opa334.ccsupport
+Filename: ./debs/com.crctdd.stayalivelite_0.4.0_iphoneos-arm64.deb
+Size: 239908
+MD5sum: f512beaebcd9ed88bca98b2459c61ef2
+SHA1: 1acac69fc1f0ccadcd93a55fe44920396352f9a1
+SHA256: ca55a795340ecdbde911e2be4e35abacb20f91d96408b72d1ec75e7eac84b7b1
 Section: Tweaks
 Description: 轻量后台守护插件，支持多种运行方式与任务角色性能控制，让app后台运行更稳定。(支持ios15-17)
 Author: crctdd
@@ -427,22 +427,6 @@ Name: TapLink
 
 Package: com.iosdump.airdrop
 Version: 0.0.1
-Architecture: iphoneos-arm64e
-Maintainer: iosdump
-Installed-Size: 168
-Depends: mobilesubstrate
-Filename: ./debs/com.iosdump.airdrop_0.0.1_iphoneos-arm64e.deb
-Size: 3318
-MD5sum: 7bc9c25417323a3567ca98305416161e
-SHA1: e44bdae3780f0cfe278030735bb8a4f0d15a89b6
-SHA256: ef40bfd34c208f2cc1e2011dee3160d4ea04788fb5650371e7054adf1f590a61
-Section: Tweaks
-Description: 解除隔空十分钟限制iOS16+
-Author: iosdump
-Name: AirDrop
-
-Package: com.iosdump.airdrop
-Version: 0.0.1
 Architecture: iphoneos-arm64
 Maintainer: iosdump
 Installed-Size: 168
@@ -458,18 +442,18 @@ Author: iosdump
 Name: AirDrop
 
 Package: com.iosdump.airdrop
-Version: 0.0.2
-Architecture: iphoneos-arm64
+Version: 0.0.1
+Architecture: iphoneos-arm64e
 Maintainer: iosdump
-Installed-Size: 172
+Installed-Size: 168
 Depends: mobilesubstrate
-Filename: ./debs/com.iosdump.airdrop_0.0.2_iphoneos-arm64.deb
-Size: 7478
-MD5sum: 96d50d9108878a2574fca9da775bd5ff
-SHA1: 5d81f954877fc96e7ae621d370564cf9dbec9a67
-SHA256: 7610e7532d76f78476598ed4dbf0942e24ad64bc09b72b27ff3d0ca1a3e2edc8
+Filename: ./debs/com.iosdump.airdrop_0.0.1_iphoneos-arm64e.deb
+Size: 3318
+MD5sum: 7bc9c25417323a3567ca98305416161e
+SHA1: e44bdae3780f0cfe278030735bb8a4f0d15a89b6
+SHA256: ef40bfd34c208f2cc1e2011dee3160d4ea04788fb5650371e7054adf1f590a61
 Section: Tweaks
-Description: 解除隔空投送十分钟限制，支持设置自定义关闭时间，4秒内控制中心隔空投送连续点击两次所有人即可触发设置弹窗，支持iOS16.1.1+
+Description: 解除隔空十分钟限制iOS16+
 Author: iosdump
 Name: AirDrop
 
@@ -489,22 +473,21 @@ Description: 解除隔空投送十分钟限制，支持设置自定义关闭时�
 Author: iosdump
 Name: AirDrop
 
-Package: com.iosdump.appdata
-Version: 1.8.9
+Package: com.iosdump.airdrop
+Version: 0.0.2
 Architecture: iphoneos-arm64
 Maintainer: iosdump
-Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
-Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.iosdump.appdata_1.8.9_iphoneos-arm64.deb
-Size: 295646
-MD5sum: b5c98484bd80a112c770f148e9d98b88
-SHA1: e4ec2cd31dc094a151a5cbb642893637132e9be1
-SHA256: d223a6c972bdaa8c5ee96854f395f2770752b75302a2e97aed0c945e28e43d6b
+Installed-Size: 172
+Depends: mobilesubstrate
+Filename: ./debs/com.iosdump.airdrop_0.0.2_iphoneos-arm64.deb
+Size: 7478
+MD5sum: 96d50d9108878a2574fca9da775bd5ff
+SHA1: 5d81f954877fc96e7ae621d370564cf9dbec9a67
+SHA256: 7610e7532d76f78476598ed4dbf0942e24ad64bc09b72b27ff3d0ca1a3e2edc8
 Section: Tweaks
-Description: 从主屏幕查看和管理应用数据
-Author: Fouad Raheb
-Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
-Name: AppData
+Description: 解除隔空投送十分钟限制，支持设置自定义关闭时间，4秒内控制中心隔空投送连续点击两次所有人即可触发设置弹窗，支持iOS16.1.1+
+Author: iosdump
+Name: AirDrop
 
 Package: com.iosdump.appdata
 Version: 1.8.9
@@ -526,6 +509,23 @@ Name: AppData
 
 Package: com.iosdump.appdata
 Version: 1.8.9
+Architecture: iphoneos-arm64
+Maintainer: iosdump
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
+Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
+Filename: ./debs/com.iosdump.appdata_1.8.9_iphoneos-arm64.deb
+Size: 295646
+MD5sum: b5c98484bd80a112c770f148e9d98b88
+SHA1: e4ec2cd31dc094a151a5cbb642893637132e9be1
+SHA256: d223a6c972bdaa8c5ee96854f395f2770752b75302a2e97aed0c945e28e43d6b
+Section: Tweaks
+Description: 从主屏幕查看和管理应用数据
+Author: Fouad Raheb
+Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
+Name: AppData
+
+Package: com.iosdump.appdata
+Version: 1.8.9
 Architecture: iphoneos-arm
 Maintainer: iosdump
 Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
@@ -535,6 +535,23 @@ Size: 295562
 MD5sum: afe2b1d2c93aa6db8b43bfe161b0ff1f
 SHA1: a50f5e2cdb8dea6a3ee1b37f9ef7f731defeec8c
 SHA256: c132f1f144b2af234758a17efecc097889dfef92a7cec409260471d78ef0b0a1
+Section: Tweaks
+Description: 从主屏幕查看和管理应用数据
+Author: Fouad Raheb
+Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
+Name: AppData
+
+Package: com.iosdump.appdata
+Version: 1.9.0
+Architecture: iphoneos-arm
+Maintainer: iosdump
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
+Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
+Filename: ./debs/com.iosdump.appdata_1.9.0_iphoneos-arm.deb
+Size: 299802
+MD5sum: 5b8dc09d853f1a0b9020c3a413ee209c
+SHA1: 5bb4d02f14becccad2d3d0a3beb629f96dd242ef
+SHA256: 364415637df34f4670a460144222cc65fbfbd4f6cf1f54ecd6713c2e15cfb975
 Section: Tweaks
 Description: 从主屏幕查看和管理应用数据
 Author: Fouad Raheb
@@ -561,23 +578,6 @@ Name: AppData
 
 Package: com.iosdump.appdata
 Version: 1.9.0
-Architecture: iphoneos-arm
-Maintainer: iosdump
-Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
-Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.iosdump.appdata_1.9.0_iphoneos-arm.deb
-Size: 299802
-MD5sum: 5b8dc09d853f1a0b9020c3a413ee209c
-SHA1: 5bb4d02f14becccad2d3d0a3beb629f96dd242ef
-SHA256: 364415637df34f4670a460144222cc65fbfbd4f6cf1f54ecd6713c2e15cfb975
-Section: Tweaks
-Description: 从主屏幕查看和管理应用数据
-Author: Fouad Raheb
-Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
-Name: AppData
-
-Package: com.iosdump.appdata
-Version: 1.9.0
 Architecture: iphoneos-arm64
 Maintainer: iosdump
 Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
@@ -595,15 +595,15 @@ Name: AppData
 
 Package: com.iosdump.appdata
 Version: 1.9.1
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64
 Maintainer: iosdump
 Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
 Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.iosdump.appdata_1.9.1_iphoneos-arm.deb
-Size: 300016
-MD5sum: a199caf08a33bc9f49077f662c986a13
-SHA1: f7cdbcab44e89b5ec2a8b4ca91b9a2647cab0c3d
-SHA256: d160c5dc55927dfe18379949ce2c3959491fcf38243b20c305ac938722f5afe6
+Filename: ./debs/com.iosdump.appdata_1.9.1_iphoneos-arm64.deb
+Size: 300058
+MD5sum: 6ea3b0ec0b26e22c70e8a89f5e4047dc
+SHA1: 0ab1301ae35b6997dd54617e18a9e2ea5c3e2292
+SHA256: c2f798715129b7bc1888a9bd6a4a2c0c3f91dde441d79ffc828e366700c1d527
 Section: Tweaks
 Description: 从主屏幕查看和管理应用数据
 Author: Fouad Raheb
@@ -630,15 +630,15 @@ Name: AppData
 
 Package: com.iosdump.appdata
 Version: 1.9.1
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm
 Maintainer: iosdump
 Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
 Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.iosdump.appdata_1.9.1_iphoneos-arm64.deb
-Size: 300058
-MD5sum: 6ea3b0ec0b26e22c70e8a89f5e4047dc
-SHA1: 0ab1301ae35b6997dd54617e18a9e2ea5c3e2292
-SHA256: c2f798715129b7bc1888a9bd6a4a2c0c3f91dde441d79ffc828e366700c1d527
+Filename: ./debs/com.iosdump.appdata_1.9.1_iphoneos-arm.deb
+Size: 300016
+MD5sum: a199caf08a33bc9f49077f662c986a13
+SHA1: f7cdbcab44e89b5ec2a8b4ca91b9a2647cab0c3d
+SHA256: d160c5dc55927dfe18379949ce2c3959491fcf38243b20c305ac938722f5afe6
 Section: Tweaks
 Description: 从主屏幕查看和管理应用数据
 Author: Fouad Raheb
@@ -647,16 +647,15 @@ Name: AppData
 
 Package: com.iosdump.appdata
 Version: 1.9.2
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm
 Maintainer: iosdump
-Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
 Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.iosdump.appdata_1.9.2_iphoneos-arm64e.deb
-Size: 252044
-MD5sum: 9ac5ddd714018f9cf889bfd73a920cf2
-SHA1: 73f312ab1f94e775535f2c363db4da3c5116017e
-SHA256: c4a9cb04f0e4038d9ee3916fb19219bf29d9b6c27fd5cb4acffd1e67a6ed1c8c
+Filename: ./debs/com.iosdump.appdata_1.9.2_iphoneos-arm.deb
+Size: 306284
+MD5sum: 020f4bc0f4c9581485d4470cdaf0c2d0
+SHA1: 609463dcf98a9e88c005b9e6d3df416af60508b6
+SHA256: 00d9909f39ef47a8f4bf649f8247d853275b39aff50f613315542c839bb340d1
 Section: Tweaks
 Description: 从主屏幕查看和管理应用数据
 Author: Fouad Raheb
@@ -682,15 +681,34 @@ Name: AppData
 
 Package: com.iosdump.appdata
 Version: 1.9.2
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64e
 Maintainer: iosdump
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
 Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.iosdump.appdata_1.9.2_iphoneos-arm.deb
-Size: 306284
-MD5sum: 020f4bc0f4c9581485d4470cdaf0c2d0
-SHA1: 609463dcf98a9e88c005b9e6d3df416af60508b6
-SHA256: 00d9909f39ef47a8f4bf649f8247d853275b39aff50f613315542c839bb340d1
+Filename: ./debs/com.iosdump.appdata_1.9.2_iphoneos-arm64e.deb
+Size: 252044
+MD5sum: 9ac5ddd714018f9cf889bfd73a920cf2
+SHA1: 73f312ab1f94e775535f2c363db4da3c5116017e
+SHA256: c4a9cb04f0e4038d9ee3916fb19219bf29d9b6c27fd5cb4acffd1e67a6ed1c8c
+Section: Tweaks
+Description: 从主屏幕查看和管理应用数据
+Author: Fouad Raheb
+Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
+Name: AppData
+
+Package: com.iosdump.appdata
+Version: 1.9.3
+Architecture: iphoneos-arm64e
+Maintainer: iosdump
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
+Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
+Filename: ./debs/com.iosdump.appdata_1.9.3_iphoneos-arm64e.deb
+Size: 290516
+MD5sum: 8d7ba18a4ee908aa2ed403681734fce2
+SHA1: af9d0e3ebd8d20475f95e79cf105f7bb9b6f4258
+SHA256: 31e1e66780f959a8a16b40abbbe306502c2fbc3d0d5e1e6ecb3fc355cc88359e
 Section: Tweaks
 Description: 从主屏幕查看和管理应用数据
 Author: Fouad Raheb
@@ -732,17 +750,16 @@ Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
 Name: AppData
 
 Package: com.iosdump.appdata
-Version: 1.9.3
-Architecture: iphoneos-arm64e
+Version: 1.9.4
+Architecture: iphoneos-arm64
 Maintainer: iosdump
-Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
 Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.iosdump.appdata_1.9.3_iphoneos-arm64e.deb
-Size: 290516
-MD5sum: 8d7ba18a4ee908aa2ed403681734fce2
-SHA1: af9d0e3ebd8d20475f95e79cf105f7bb9b6f4258
-SHA256: 31e1e66780f959a8a16b40abbbe306502c2fbc3d0d5e1e6ecb3fc355cc88359e
+Filename: ./debs/com.iosdump.appdata_1.9.4_iphoneos-arm64.deb
+Size: 352110
+MD5sum: 6d3f7e5f5c2197124fed520704efb7be
+SHA1: 0fe74f55572dae78471b4d7b8b7bbdbe3413d89c
+SHA256: b535ab5feb7f5d5fb4f24d1f04e38dfcbd667edd4de117085826fdd20f71996a
 Section: Tweaks
 Description: 从主屏幕查看和管理应用数据
 Author: Fouad Raheb
@@ -769,23 +786,6 @@ Name: AppData
 
 Package: com.iosdump.appdata
 Version: 1.9.4
-Architecture: iphoneos-arm64
-Maintainer: iosdump
-Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
-Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.iosdump.appdata_1.9.4_iphoneos-arm64.deb
-Size: 352110
-MD5sum: 6d3f7e5f5c2197124fed520704efb7be
-SHA1: 0fe74f55572dae78471b4d7b8b7bbdbe3413d89c
-SHA256: b535ab5feb7f5d5fb4f24d1f04e38dfcbd667edd4de117085826fdd20f71996a
-Section: Tweaks
-Description: 从主屏幕查看和管理应用数据
-Author: Fouad Raheb
-Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
-Name: AppData
-
-Package: com.iosdump.appdata
-Version: 1.9.4
 Architecture: iphoneos-arm
 Maintainer: iosdump
 Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
@@ -795,6 +795,23 @@ Size: 352074
 MD5sum: cd923684a86cdc7841fb8cd1e99fe57f
 SHA1: e0c03e270f772331bca4844be7cb0cc0333afaa6
 SHA256: 93f3be2092db1dee39798dfaed191a9742e83b8b3c5aaa5a4f246de4e6dbb63a
+Section: Tweaks
+Description: 从主屏幕查看和管理应用数据
+Author: Fouad Raheb
+Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
+Name: AppData
+
+Package: com.iosdump.appdata
+Version: 1.9.5
+Architecture: iphoneos-arm64
+Maintainer: iosdump
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
+Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
+Filename: ./debs/com.iosdump.appdata_1.9.5_iphoneos-arm64.deb
+Size: 359134
+MD5sum: b282e4190d6a1298c4ebae00237a2252
+SHA1: a3d5ab4c6c766b1765819401f0a2824bfef7d0a7
+SHA256: 978926c95730c441303b5d05c09444a3b8eeb00e8864bb56c829dc89876be07f
 Section: Tweaks
 Description: 从主屏幕查看和管理应用数据
 Author: Fouad Raheb
@@ -821,23 +838,6 @@ Name: AppData
 
 Package: com.iosdump.appdata
 Version: 1.9.5
-Architecture: iphoneos-arm64
-Maintainer: iosdump
-Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
-Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.iosdump.appdata_1.9.5_iphoneos-arm64.deb
-Size: 359134
-MD5sum: b282e4190d6a1298c4ebae00237a2252
-SHA1: a3d5ab4c6c766b1765819401f0a2824bfef7d0a7
-SHA256: 978926c95730c441303b5d05c09444a3b8eeb00e8864bb56c829dc89876be07f
-Section: Tweaks
-Description: 从主屏幕查看和管理应用数据
-Author: Fouad Raheb
-Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
-Name: AppData
-
-Package: com.iosdump.appdata
-Version: 1.9.5
 Architecture: iphoneos-arm
 Maintainer: iosdump
 Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
@@ -847,23 +847,6 @@ Size: 359114
 MD5sum: acf1bc97f887bfd7343705dcd57b2af0
 SHA1: 60df4af726b8a1c05d4d82b2b8a42d9f3434467c
 SHA256: 7917a54bd49a39d1f9fd6b6007136b5f46face4b2f4e5e43d6e43f4f3dae406b
-Section: Tweaks
-Description: 从主屏幕查看和管理应用数据
-Author: Fouad Raheb
-Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
-Name: AppData
-
-Package: com.iosdump.appdata
-Version: 1.9.6
-Architecture: iphoneos-arm
-Maintainer: iosdump
-Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
-Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.iosdump.appdata_1.9.6_iphoneos-arm.deb
-Size: 360090
-MD5sum: db54ae321c5adb351d2b08237a206ee8
-SHA1: 24f539fc0358024f082f0018044359287d7b132a
-SHA256: 4b3fe123f7dbf9d43cc7be0bb1f6b806b13104facae9f5e42ab94878f79f07df
 Section: Tweaks
 Description: 从主屏幕查看和管理应用数据
 Author: Fouad Raheb
@@ -899,6 +882,23 @@ Size: 360178
 MD5sum: 8904efded4e5f4d426695414cbf0206e
 SHA1: 741cb4e965f2217d982131226b20f72a481d851a
 SHA256: a4ca80339ed9b7af125623f79703acb83a44c4fcee86bb22c50df89fa88b9786
+Section: Tweaks
+Description: 从主屏幕查看和管理应用数据
+Author: Fouad Raheb
+Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
+Name: AppData
+
+Package: com.iosdump.appdata
+Version: 1.9.6
+Architecture: iphoneos-arm
+Maintainer: iosdump
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
+Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
+Filename: ./debs/com.iosdump.appdata_1.9.6_iphoneos-arm.deb
+Size: 360090
+MD5sum: db54ae321c5adb351d2b08237a206ee8
+SHA1: 24f539fc0358024f082f0018044359287d7b132a
+SHA256: 4b3fe123f7dbf9d43cc7be0bb1f6b806b13104facae9f5e42ab94878f79f07df
 Section: Tweaks
 Description: 从主屏幕查看和管理应用数据
 Author: Fouad Raheb
@@ -959,23 +959,6 @@ Name: AppData
 
 Package: com.iosdump.appdata
 Version: 2.0.1
-Architecture: iphoneos-arm
-Maintainer: iosdump
-Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
-Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.iosdump.appdata_2.0.1_iphoneos-arm.deb
-Size: 384990
-MD5sum: c47dabc89310ad7567fb56c8a018fb84
-SHA1: bda4c2935a9c8d4ad424954b60d817f02f274829
-SHA256: 70f09086482a4bee6a789cc8304ec4deecab02ffbbe7384ddba48344f396babc
-Section: Tweaks
-Description: 从主屏幕查看和管理应用数据
-Author: Fouad Raheb
-Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
-Name: AppData
-
-Package: com.iosdump.appdata
-Version: 2.0.1
 Architecture: iphoneos-arm64
 Maintainer: iosdump
 Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
@@ -985,6 +968,23 @@ Size: 385008
 MD5sum: ff0ac023ce07dd072ce9800f8dd16784
 SHA1: 7ec31146945cc7baa28a2f86946aa22d688372b0
 SHA256: 9598afa0fb7024c736292359ff9f9049d3b7aa76827b6fb0536cc4216d7bc47e
+Section: Tweaks
+Description: 从主屏幕查看和管理应用数据
+Author: Fouad Raheb
+Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
+Name: AppData
+
+Package: com.iosdump.appdata
+Version: 2.0.1
+Architecture: iphoneos-arm
+Maintainer: iosdump
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
+Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
+Filename: ./debs/com.iosdump.appdata_2.0.1_iphoneos-arm.deb
+Size: 384990
+MD5sum: c47dabc89310ad7567fb56c8a018fb84
+SHA1: bda4c2935a9c8d4ad424954b60d817f02f274829
+SHA256: 70f09086482a4bee6a789cc8304ec4deecab02ffbbe7384ddba48344f396babc
 Section: Tweaks
 Description: 从主屏幕查看和管理应用数据
 Author: Fouad Raheb
@@ -1028,23 +1028,6 @@ Name: AppData
 
 Package: com.iosdump.appdata
 Version: 2.1.0
-Architecture: iphoneos-arm64
-Maintainer: iosdump
-Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
-Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.iosdump.appdata_2.1.0_iphoneos-arm64.deb
-Size: 394484
-MD5sum: e0e5523625cf110d915ff4c6778101de
-SHA1: cf407c68a08e2f05d7065af4e37d35eb40e447a8
-SHA256: 6410dd3b6cdfcfebc86b80bebae821f7fa07f982337cecc90d97461f89a8d072
-Section: Tweaks
-Description: 从主屏幕查看和管理应用数据
-Author: Fouad Raheb
-Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
-Name: AppData
-
-Package: com.iosdump.appdata
-Version: 2.1.0
 Architecture: iphoneos-arm64e
 Maintainer: iosdump
 Pre-Depends: rootless-compat(>= 0.9)
@@ -1062,17 +1045,33 @@ Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
 Name: AppData
 
 Package: com.iosdump.appdata
-Version: 2.2.0
-Architecture: iphoneos-arm64e
+Version: 2.1.0
+Architecture: iphoneos-arm64
 Maintainer: iosdump
-Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
 Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.iosdump.appdata_2.2.0_iphoneos-arm64e.deb
-Size: 365296
-MD5sum: f52f76ce5b27069c6a388f6e8cbcd8a0
-SHA1: 21ff17df1d624223bcfd73984ea1009f939bbddc
-SHA256: 7c2015c46009d64f58385fb63a09f3bf3e478717b7a28fa791080dfca8aba8ec
+Filename: ./debs/com.iosdump.appdata_2.1.0_iphoneos-arm64.deb
+Size: 394484
+MD5sum: e0e5523625cf110d915ff4c6778101de
+SHA1: cf407c68a08e2f05d7065af4e37d35eb40e447a8
+SHA256: 6410dd3b6cdfcfebc86b80bebae821f7fa07f982337cecc90d97461f89a8d072
+Section: Tweaks
+Description: 从主屏幕查看和管理应用数据
+Author: Fouad Raheb
+Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
+Name: AppData
+
+Package: com.iosdump.appdata
+Version: 2.2.0
+Architecture: iphoneos-arm
+Maintainer: iosdump
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
+Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
+Filename: ./debs/com.iosdump.appdata_2.2.0_iphoneos-arm.deb
+Size: 435352
+MD5sum: e0ae16e87106556e1379c72d0cfdda21
+SHA1: 01048e093b0d5e4373689b3d5c2a5e17a2d4addd
+SHA256: 3aa95fd713f0e34af7f4c2d06f2a2b1b78ea6ab720ab1c529d5c3c66de2678bc
 Section: Tweaks
 Description: 从主屏幕查看和管理应用数据
 Author: Fouad Raheb
@@ -1098,15 +1097,16 @@ Name: AppData
 
 Package: com.iosdump.appdata
 Version: 2.2.0
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64e
 Maintainer: iosdump
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
 Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.iosdump.appdata_2.2.0_iphoneos-arm.deb
-Size: 435352
-MD5sum: e0ae16e87106556e1379c72d0cfdda21
-SHA1: 01048e093b0d5e4373689b3d5c2a5e17a2d4addd
-SHA256: 3aa95fd713f0e34af7f4c2d06f2a2b1b78ea6ab720ab1c529d5c3c66de2678bc
+Filename: ./debs/com.iosdump.appdata_2.2.0_iphoneos-arm64e.deb
+Size: 365296
+MD5sum: f52f76ce5b27069c6a388f6e8cbcd8a0
+SHA1: 21ff17df1d624223bcfd73984ea1009f939bbddc
+SHA256: 7c2015c46009d64f58385fb63a09f3bf3e478717b7a28fa791080dfca8aba8ec
 Section: Tweaks
 Description: 从主屏幕查看和管理应用数据
 Author: Fouad Raheb
@@ -1185,23 +1185,6 @@ Name: AppData
 
 Package: com.iosdump.appdata
 Version: 2.4.0
-Architecture: iphoneos-arm
-Maintainer: iosdump
-Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
-Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.iosdump.appdata_2.4.0_iphoneos-arm.deb
-Size: 1270756
-MD5sum: 24b48376da58104dc8b12f39f9c1de2f
-SHA1: ed6c40cf0483597afe16c502a11ef227a6a8746a
-SHA256: 3b0ce36a1f99b45d1d037f0256404f11bf7df4373126cc1d304436220906c23a
-Section: Tweaks
-Description: 从主屏幕查看和管理应用数据
-Author: iosdump
-Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
-Name: AppData
-
-Package: com.iosdump.appdata
-Version: 2.4.0
 Architecture: iphoneos-arm64
 Maintainer: iosdump
 Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
@@ -1218,16 +1201,16 @@ Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
 Name: AppData
 
 Package: com.iosdump.appdata
-Version: 2.5.1
-Architecture: iphoneos-arm64
+Version: 2.4.0
+Architecture: iphoneos-arm
 Maintainer: iosdump
 Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
 Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.iosdump.appdata_2.5.1_iphoneos-arm64.deb
-Size: 1820238
-MD5sum: cd04242f839093349079772fd4d27704
-SHA1: 38b6c3abc1fb6f31758305203ff7352d32e85ad1
-SHA256: deca591e251ce8b720012e215d94ba0b9a831bdb1988787af63f26c405780a61
+Filename: ./debs/com.iosdump.appdata_2.4.0_iphoneos-arm.deb
+Size: 1270756
+MD5sum: 24b48376da58104dc8b12f39f9c1de2f
+SHA1: ed6c40cf0483597afe16c502a11ef227a6a8746a
+SHA256: 3b0ce36a1f99b45d1d037f0256404f11bf7df4373126cc1d304436220906c23a
 Section: Tweaks
 Description: 从主屏幕查看和管理应用数据
 Author: iosdump
@@ -1270,6 +1253,23 @@ Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
 Name: AppData
 
 Package: com.iosdump.appdata
+Version: 2.5.1
+Architecture: iphoneos-arm64
+Maintainer: iosdump
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
+Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
+Filename: ./debs/com.iosdump.appdata_2.5.1_iphoneos-arm64.deb
+Size: 1820238
+MD5sum: cd04242f839093349079772fd4d27704
+SHA1: 38b6c3abc1fb6f31758305203ff7352d32e85ad1
+SHA256: deca591e251ce8b720012e215d94ba0b9a831bdb1988787af63f26c405780a61
+Section: Tweaks
+Description: 从主屏幕查看和管理应用数据
+Author: iosdump
+Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
+Name: AppData
+
+Package: com.iosdump.appdata
 Version: 2.5.3
 Architecture: iphoneos-arm
 Maintainer: iosdump
@@ -1288,6 +1288,23 @@ Name: AppData
 
 Package: com.iosdump.appdata
 Version: 2.5.3
+Architecture: iphoneos-arm64
+Maintainer: iosdump
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
+Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
+Filename: ./debs/com.iosdump.appdata_2.5.3_iphoneos-arm64.deb
+Size: 1857564
+MD5sum: e25766313b166f2ebee60771adbe1e06
+SHA1: e2c33496b99de7b3c446ac29b483050786652e3e
+SHA256: 295253b7c045471693e23b4b62f886b51b9e6c1e7c5b5ab4c39cff422044787e
+Section: Tweaks
+Description: 从主屏幕查看和管理应用数据
+Author: iosdump
+Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
+Name: AppData
+
+Package: com.iosdump.appdata
+Version: 2.5.3
 Architecture: iphoneos-arm64e
 Maintainer: iosdump
 Pre-Depends: rootless-compat(>= 0.9)
@@ -1298,23 +1315,6 @@ Size: 3552948
 MD5sum: 80eafe3fdf4a34c26083d5e2af21ddf3
 SHA1: 9031a77cbfe44ca4fd6254d9e510baefe1b1a88f
 SHA256: cac768c3ce43384bdaf0eee355905d5bb95a8708508e8f28ae41596ed1efc808
-Section: Tweaks
-Description: 从主屏幕查看和管理应用数据
-Author: iosdump
-Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
-Name: AppData
-
-Package: com.iosdump.appdata
-Version: 2.5.3
-Architecture: iphoneos-arm64
-Maintainer: iosdump
-Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
-Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.iosdump.appdata_2.5.3_iphoneos-arm64.deb
-Size: 1857564
-MD5sum: e25766313b166f2ebee60771adbe1e06
-SHA1: e2c33496b99de7b3c446ac29b483050786652e3e
-SHA256: 295253b7c045471693e23b4b62f886b51b9e6c1e7c5b5ab4c39cff422044787e
 Section: Tweaks
 Description: 从主屏幕查看和管理应用数据
 Author: iosdump
@@ -1375,23 +1375,6 @@ Name: AppData
 
 Package: com.iosdump.appdata
 Version: 2.6.6
-Architecture: iphoneos-arm
-Maintainer: iosdump
-Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
-Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.iosdump.appdata_2.6.6_iphoneos-arm.deb
-Size: 2067118
-MD5sum: 0f7959dcd66caa14c5fb291c269bd1a0
-SHA1: f927569cbff2d66c02353a9df0a15875f2ea6b32
-SHA256: 22f46b4f549438b90ed0ef97df9e20af43bceeef002b8dd6c27f850760b34b78
-Section: Tweaks
-Description: 在主屏幕查看应用数据与管理应用
-Author: iosdump
-Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
-Name: AppData
-
-Package: com.iosdump.appdata
-Version: 2.6.6
 Architecture: iphoneos-arm64
 Maintainer: iosdump
 Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
@@ -1419,6 +1402,40 @@ Size: 3906074
 MD5sum: d15aba3a452c6a5994d3726d2389b31f
 SHA1: c1f2347173a9288f3e562f13a48dd9c62dc0ca71
 SHA256: 3df8b2a6a4ad252221b8320b32ba1f204871614fa00625007e1ff9a836d6df48
+Section: Tweaks
+Description: 在主屏幕查看应用数据与管理应用
+Author: iosdump
+Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
+Name: AppData
+
+Package: com.iosdump.appdata
+Version: 2.6.6
+Architecture: iphoneos-arm
+Maintainer: iosdump
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
+Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
+Filename: ./debs/com.iosdump.appdata_2.6.6_iphoneos-arm.deb
+Size: 2067118
+MD5sum: 0f7959dcd66caa14c5fb291c269bd1a0
+SHA1: f927569cbff2d66c02353a9df0a15875f2ea6b32
+SHA256: 22f46b4f549438b90ed0ef97df9e20af43bceeef002b8dd6c27f850760b34b78
+Section: Tweaks
+Description: 在主屏幕查看应用数据与管理应用
+Author: iosdump
+Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
+Name: AppData
+
+Package: com.iosdump.appdata
+Version: 2.6.7
+Architecture: iphoneos-arm64
+Maintainer: iosdump
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
+Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
+Filename: ./debs/com.iosdump.appdata_2.6.7_iphoneos-arm64.deb
+Size: 2064710
+MD5sum: 15e736ba5b3838fdc426bbc425fdc9f8
+SHA1: 9ec0b5d172a2cda7a843cc63bebbab34cf5e76ce
+SHA256: 05cbce2b19b43fee0f43ebe2a764e3eb446be2eb719601e3af2cc71e6f44d0c9
 Section: Tweaks
 Description: 在主屏幕查看应用数据与管理应用
 Author: iosdump
@@ -1454,23 +1471,6 @@ Size: 2064586
 MD5sum: de0b16e355afe0a2cbc19b0647e681f1
 SHA1: cf44a73abfe561132cf7950006b74741d3d7f33b
 SHA256: d03249e0ba1e6b032f43e3e83a7acef8fae451c0399e064266327514b504f7d9
-Section: Tweaks
-Description: 在主屏幕查看应用数据与管理应用
-Author: iosdump
-Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
-Name: AppData
-
-Package: com.iosdump.appdata
-Version: 2.6.7
-Architecture: iphoneos-arm64
-Maintainer: iosdump
-Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
-Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.iosdump.appdata_2.6.7_iphoneos-arm64.deb
-Size: 2064710
-MD5sum: 15e736ba5b3838fdc426bbc425fdc9f8
-SHA1: 9ec0b5d172a2cda7a843cc63bebbab34cf5e76ce
-SHA256: 05cbce2b19b43fee0f43ebe2a764e3eb446be2eb719601e3af2cc71e6f44d0c9
 Section: Tweaks
 Description: 在主屏幕查看应用数据与管理应用
 Author: iosdump
@@ -1531,15 +1531,15 @@ Name: AppData
 
 Package: com.iosdump.appdata
 Version: 2.6.9
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64
 Maintainer: iosdump
 Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
 Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.iosdump.appdata_2.6.9_iphoneos-arm.deb
-Size: 2077008
-MD5sum: f04c6aa646057413fee7ad328db38520
-SHA1: 446325501b1a179828a0d3907129d0863fc778e4
-SHA256: 27f95b667b8da1ad547920fb8c54a66d8440c83ac381013634459477a9735201
+Filename: ./debs/com.iosdump.appdata_2.6.9_iphoneos-arm64.deb
+Size: 2077012
+MD5sum: 9f5529b945767855cd84b2c50db368c7
+SHA1: 25aec48697b0a21bd000a252311838ff88c5fd83
+SHA256: 06314a02cd6a04fa7c1f24d3b7a8a0c1154c6834795971741e42fc669e8e27cb
 Section: Tweaks
 Description: 在主屏幕查看应用数据与管理应用
 Author: iosdump
@@ -1566,15 +1566,15 @@ Name: AppData
 
 Package: com.iosdump.appdata
 Version: 2.6.9
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm
 Maintainer: iosdump
 Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
 Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.iosdump.appdata_2.6.9_iphoneos-arm64.deb
-Size: 2077012
-MD5sum: 9f5529b945767855cd84b2c50db368c7
-SHA1: 25aec48697b0a21bd000a252311838ff88c5fd83
-SHA256: 06314a02cd6a04fa7c1f24d3b7a8a0c1154c6834795971741e42fc669e8e27cb
+Filename: ./debs/com.iosdump.appdata_2.6.9_iphoneos-arm.deb
+Size: 2077008
+MD5sum: f04c6aa646057413fee7ad328db38520
+SHA1: 446325501b1a179828a0d3907129d0863fc778e4
+SHA256: 27f95b667b8da1ad547920fb8c54a66d8440c83ac381013634459477a9735201
 Section: Tweaks
 Description: 在主屏幕查看应用数据与管理应用
 Author: iosdump
@@ -1600,6 +1600,23 @@ Name: AppData
 
 Package: com.iosdump.appdata
 Version: 2.7.0
+Architecture: iphoneos-arm64
+Maintainer: iosdump
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
+Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
+Filename: ./debs/com.iosdump.appdata_2.7.0_iphoneos-arm64.deb
+Size: 2087954
+MD5sum: f5819ac1c23fef18c31dff18f14bb71e
+SHA1: f2912bf737589732d2ba60fce1dc2d1b64b3aade
+SHA256: a3e3ad6ccb4d9f5f692abb417f4c99b9c08f4a7475db60629f68bcbb8e7cc885
+Section: Tweaks
+Description: 在主屏幕查看应用数据与管理应用
+Author: iosdump
+Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
+Name: AppData
+
+Package: com.iosdump.appdata
+Version: 2.7.0
 Architecture: iphoneos-arm64e
 Maintainer: iosdump
 Pre-Depends: rootless-compat(>= 0.9)
@@ -1610,23 +1627,6 @@ Size: 3948710
 MD5sum: 217d8584803fb530f72fddc1c99073a0
 SHA1: 1b5a69ab854a0f8078672a7a96f3499957f3cf3d
 SHA256: de7af5b0b376fb16c09c94e55401c7784ed9ee429f3d260d29bac0602fdd62cc
-Section: Tweaks
-Description: 在主屏幕查看应用数据与管理应用
-Author: iosdump
-Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
-Name: AppData
-
-Package: com.iosdump.appdata
-Version: 2.7.0
-Architecture: iphoneos-arm64
-Maintainer: iosdump
-Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
-Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.iosdump.appdata_2.7.0_iphoneos-arm64.deb
-Size: 2087954
-MD5sum: f5819ac1c23fef18c31dff18f14bb71e
-SHA1: f2912bf737589732d2ba60fce1dc2d1b64b3aade
-SHA256: a3e3ad6ccb4d9f5f692abb417f4c99b9c08f4a7475db60629f68bcbb8e7cc885
 Section: Tweaks
 Description: 在主屏幕查看应用数据与管理应用
 Author: iosdump
@@ -1652,24 +1652,6 @@ Name: AppData
 
 Package: com.iosdump.appdata
 Version: 2.7.1
-Architecture: iphoneos-arm64e
-Maintainer: iosdump
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
-Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.iosdump.appdata_2.7.1_iphoneos-arm64e.deb
-Size: 3944654
-MD5sum: e1c2d0092e43d6a85ad008a640334a71
-SHA1: f54f0389e1c318ef5ed94a6f37f8ddc228d26ee4
-SHA256: dfcb80c6334469c93fbea92f5be5f77670068cbbd1a8c691464ae4ed4e373905
-Section: Tweaks
-Description: 在主屏幕查看应用数据与管理应用
-Author: iosdump
-Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
-Name: AppData
-
-Package: com.iosdump.appdata
-Version: 2.7.1
 Architecture: iphoneos-arm
 Maintainer: iosdump
 Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
@@ -1686,17 +1668,17 @@ Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
 Name: AppData
 
 Package: com.iosdump.appdata
-Version: 2.7.3
+Version: 2.7.1
 Architecture: iphoneos-arm64e
 Maintainer: iosdump
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
 Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/com.iosdump.appdata_2.7.3_iphoneos-arm64e.deb
-Size: 3927688
-MD5sum: a38359585fb4ca0c91b84d3cca0c88cd
-SHA1: 2183f4a9aec5a2732d15550282dbd5c993db40f6
-SHA256: a3cb7080e4631cfe51dcac084114d86de63928c7b88ed1a2a3a6c76da479940f
+Filename: ./debs/com.iosdump.appdata_2.7.1_iphoneos-arm64e.deb
+Size: 3944654
+MD5sum: e1c2d0092e43d6a85ad008a640334a71
+SHA1: f54f0389e1c318ef5ed94a6f37f8ddc228d26ee4
+SHA256: dfcb80c6334469c93fbea92f5be5f77670068cbbd1a8c691464ae4ed4e373905
 Section: Tweaks
 Description: 在主屏幕查看应用数据与管理应用
 Author: iosdump
@@ -1731,6 +1713,24 @@ Size: 2077070
 MD5sum: 92f9b4f84c0b842021d4ea320edebf62
 SHA1: aabfda4f5e055cc11c5c162983f2012a4f600c2b
 SHA256: 2dd3ed65fde9310febb24996a3688d174d099d671e067c6ae55d1b73e7c7efa0
+Section: Tweaks
+Description: 在主屏幕查看应用数据与管理应用
+Author: iosdump
+Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
+Name: AppData
+
+Package: com.iosdump.appdata
+Version: 2.7.3
+Architecture: iphoneos-arm64e
+Maintainer: iosdump
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
+Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
+Filename: ./debs/com.iosdump.appdata_2.7.3_iphoneos-arm64e.deb
+Size: 3927688
+MD5sum: a38359585fb4ca0c91b84d3cca0c88cd
+SHA1: 2183f4a9aec5a2732d15550282dbd5c993db40f6
+SHA256: a3cb7080e4631cfe51dcac084114d86de63928c7b88ed1a2a3a6c76da479940f
 Section: Tweaks
 Description: 在主屏幕查看应用数据与管理应用
 Author: iosdump
@@ -1791,22 +1791,6 @@ Name: AppData
 
 Package: com.iosdump.appmute
 Version: 0.0.1
-Architecture: iphoneos-arm64
-Maintainer: iosdump
-Installed-Size: 172
-Depends: mobilesubstrate
-Filename: ./debs/com.iosdump.appmute_0.0.1_iphoneos-arm64.deb
-Size: 11662
-MD5sum: fd12cb6ed8e64c8d4a742a7baa3ed5d7
-SHA1: 902e6316a9fa3dabd104bdbcc051fc0e8c39fbd2
-SHA256: a1ccf6cadb1c1b612693038cb708cdacba217168d72bc3e15a26d79baab87d93
-Section: Tweaks
-Description: 支持iOS14-17桌面长按图标快捷开启启动应用自动静音媒体音量开关。
-Author: iosdump
-Name: AppMute
-
-Package: com.iosdump.appmute
-Version: 0.0.1
 Architecture: iphoneos-arm
 Maintainer: iosdump
 Installed-Size: 172
@@ -1816,6 +1800,22 @@ Size: 11722
 MD5sum: 02caf2a2b3a7c1e4fbbe52a2edc970c4
 SHA1: 0708f20f44f83820aeb69df8da9609c3ce85d968
 SHA256: 848afb98cfc024e778fb338df0c2cc1b3b04b06c608007c5a164d9e5b142d3a9
+Section: Tweaks
+Description: 支持iOS14-17桌面长按图标快捷开启启动应用自动静音媒体音量开关。
+Author: iosdump
+Name: AppMute
+
+Package: com.iosdump.appmute
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: iosdump
+Installed-Size: 172
+Depends: mobilesubstrate
+Filename: ./debs/com.iosdump.appmute_0.0.1_iphoneos-arm64.deb
+Size: 11662
+MD5sum: fd12cb6ed8e64c8d4a742a7baa3ed5d7
+SHA1: 902e6316a9fa3dabd104bdbcc051fc0e8c39fbd2
+SHA256: a1ccf6cadb1c1b612693038cb708cdacba217168d72bc3e15a26d79baab87d93
 Section: Tweaks
 Description: 支持iOS14-17桌面长按图标快捷开启启动应用自动静音媒体音量开关。
 Author: iosdump
@@ -1839,15 +1839,15 @@ Name: AppMute
 
 Package: com.iosdump.customcallbg
 Version: 0.0.1
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64
 Maintainer: iosdump
 Installed-Size: 408
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.customcallbg_0.0.1_iphoneos-arm.deb
-Size: 28850
-MD5sum: 0816aaa2fa9dd94a9e6110dd3265303b
-SHA1: a089ac5001dd69637a7e2b905bbd7a3dc292e3c0
-SHA256: d955f50173a9510dd6d93cffa87419155cedbd7c4c57e55d27f4076c56c86ea1
+Filename: ./debs/com.iosdump.customcallbg_0.0.1_iphoneos-arm64.deb
+Size: 28926
+MD5sum: a3c36238b6bcd93bb2554078c0a8d4f2
+SHA1: 0e84e91696c9f653b7ae1f4fe2519b52802f5b3e
+SHA256: fb40e55d184f0c6f2bed0f7b125b64ed2d350475c26d6dd1cc8364ce160ea039
 Section: Tweaks
 Description: iOS 14-17 自定义来去电背景插件
 Author: iosdump
@@ -1872,15 +1872,15 @@ Name: CustomCallBg
 
 Package: com.iosdump.customcallbg
 Version: 0.0.1
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm
 Maintainer: iosdump
 Installed-Size: 408
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.customcallbg_0.0.1_iphoneos-arm64.deb
-Size: 28926
-MD5sum: a3c36238b6bcd93bb2554078c0a8d4f2
-SHA1: 0e84e91696c9f653b7ae1f4fe2519b52802f5b3e
-SHA256: fb40e55d184f0c6f2bed0f7b125b64ed2d350475c26d6dd1cc8364ce160ea039
+Filename: ./debs/com.iosdump.customcallbg_0.0.1_iphoneos-arm.deb
+Size: 28850
+MD5sum: 0816aaa2fa9dd94a9e6110dd3265303b
+SHA1: a089ac5001dd69637a7e2b905bbd7a3dc292e3c0
+SHA256: d955f50173a9510dd6d93cffa87419155cedbd7c4c57e55d27f4076c56c86ea1
 Section: Tweaks
 Description: iOS 14-17 自定义来去电背景插件
 Author: iosdump
@@ -1936,15 +1936,15 @@ Name: CustomCallBg
 
 Package: com.iosdump.customcallbg
 Version: 0.0.3
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm64e
 Maintainer: iosdump
-Installed-Size: 428
+Installed-Size: 408
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.customcallbg_0.0.3_iphoneos-arm64.deb
-Size: 30586
-MD5sum: eeb3d24208e0d6a73589ef427425a8c8
-SHA1: 241a8d78c63abaee727eee96fc770487942ca0e8
-SHA256: 1dbe37676ef6a6def24c18966e5a290dfe7a3379f74a969d16c1a4bc267122a9
+Filename: ./debs/com.iosdump.customcallbg_0.0.3_iphoneos-arm64e.deb
+Size: 28954
+MD5sum: 7f601aaade69d595976d266b207dce36
+SHA1: c78cf1512498c45a4bc808283f50c87c71f7bd7a
+SHA256: 789a721be281ad1c7d3fed4b93119e8247b6f10876f352240b6042c631c79d32
 Section: Tweaks
 Description: iOS 14-17 自定义来去电背景插件
 Author: iosdump
@@ -1968,15 +1968,15 @@ Name: CustomCallBg
 
 Package: com.iosdump.customcallbg
 Version: 0.0.3
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm64
 Maintainer: iosdump
-Installed-Size: 408
+Installed-Size: 428
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.customcallbg_0.0.3_iphoneos-arm64e.deb
-Size: 28954
-MD5sum: 7f601aaade69d595976d266b207dce36
-SHA1: c78cf1512498c45a4bc808283f50c87c71f7bd7a
-SHA256: 789a721be281ad1c7d3fed4b93119e8247b6f10876f352240b6042c631c79d32
+Filename: ./debs/com.iosdump.customcallbg_0.0.3_iphoneos-arm64.deb
+Size: 30586
+MD5sum: eeb3d24208e0d6a73589ef427425a8c8
+SHA1: 241a8d78c63abaee727eee96fc770487942ca0e8
+SHA256: 1dbe37676ef6a6def24c18966e5a290dfe7a3379f74a969d16c1a4bc267122a9
 Section: Tweaks
 Description: iOS 14-17 自定义来去电背景插件
 Author: iosdump
@@ -1984,15 +1984,15 @@ Name: CustomCallBg
 
 Package: com.iosdump.customcallbg
 Version: 0.0.4
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm
 Maintainer: iosdump
 Installed-Size: 428
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.customcallbg_0.0.4_iphoneos-arm64.deb
-Size: 33844
-MD5sum: c8dd096d8909985fe7d01682de0c5c54
-SHA1: 07ec37ae7593355fcdf505ebab04e475d5897733
-SHA256: 75950dbf9e20fb29afae62bcb21b3d4908072aea4f909092a12b164858a189aa
+Filename: ./debs/com.iosdump.customcallbg_0.0.4_iphoneos-arm.deb
+Size: 33962
+MD5sum: 89da498aa51378aaf7e1757fb30a7875
+SHA1: 3c9973bc7dafe524196112a089740b223e0b070c
+SHA256: 24f428739f5ff43ab25ad98bd30328b765165d8b42bdc37e1d2f83809397125a
 Section: Tweaks
 Description: iOS 14-17 自定义来去电背景插件
 Author: iosdump
@@ -2016,15 +2016,31 @@ Name: CustomCallBg
 
 Package: com.iosdump.customcallbg
 Version: 0.0.4
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64
 Maintainer: iosdump
 Installed-Size: 428
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.customcallbg_0.0.4_iphoneos-arm.deb
-Size: 33962
-MD5sum: 89da498aa51378aaf7e1757fb30a7875
-SHA1: 3c9973bc7dafe524196112a089740b223e0b070c
-SHA256: 24f428739f5ff43ab25ad98bd30328b765165d8b42bdc37e1d2f83809397125a
+Filename: ./debs/com.iosdump.customcallbg_0.0.4_iphoneos-arm64.deb
+Size: 33844
+MD5sum: c8dd096d8909985fe7d01682de0c5c54
+SHA1: 07ec37ae7593355fcdf505ebab04e475d5897733
+SHA256: 75950dbf9e20fb29afae62bcb21b3d4908072aea4f909092a12b164858a189aa
+Section: Tweaks
+Description: iOS 14-17 自定义来去电背景插件
+Author: iosdump
+Name: CustomCallBg
+
+Package: com.iosdump.customcallbg
+Version: 0.0.5
+Architecture: iphoneos-arm
+Maintainer: iosdump
+Installed-Size: 460
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.iosdump.customcallbg_0.0.5_iphoneos-arm.deb
+Size: 41560
+MD5sum: fc858fa9b392d23d6f0870575cd59574
+SHA1: 36983d3a6088dab6d44b09bc5441d8a7ec1e7e4e
+SHA256: a7c34f6da8dd07066111cf6a7d8edb23147f97fa2aa2d554e8aaa16e1ad1319c
 Section: Tweaks
 Description: iOS 14-17 自定义来去电背景插件
 Author: iosdump
@@ -2063,38 +2079,6 @@ Author: iosdump
 Name: CustomCallBg
 
 Package: com.iosdump.customcallbg
-Version: 0.0.5
-Architecture: iphoneos-arm
-Maintainer: iosdump
-Installed-Size: 460
-Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.customcallbg_0.0.5_iphoneos-arm.deb
-Size: 41560
-MD5sum: fc858fa9b392d23d6f0870575cd59574
-SHA1: 36983d3a6088dab6d44b09bc5441d8a7ec1e7e4e
-SHA256: a7c34f6da8dd07066111cf6a7d8edb23147f97fa2aa2d554e8aaa16e1ad1319c
-Section: Tweaks
-Description: iOS 14-17 自定义来去电背景插件
-Author: iosdump
-Name: CustomCallBg
-
-Package: com.iosdump.customcallbg
-Version: 0.0.6
-Architecture: iphoneos-arm64
-Maintainer: iosdump
-Installed-Size: 764
-Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.customcallbg_0.0.6_iphoneos-arm64.deb
-Size: 69734
-MD5sum: fc37959ebfe5a073fd3dafce64148c50
-SHA1: 955c7729c7a378b1cd3ccb4d69af98da40c528d0
-SHA256: 333760a89b0ae242c097dcfe7e320562b42da519da9b3b9abdaf78fb2d90f592
-Section: Tweaks
-Description: iOS 14-17 自定义来去电背景插件
-Author: iosdump
-Name: CustomCallBg
-
-Package: com.iosdump.customcallbg
 Version: 0.0.6
 Architecture: iphoneos-arm64e
 Maintainer: iosdump
@@ -2126,21 +2110,21 @@ Description: iOS 14-17 自定义来去电背景插件
 Author: iosdump
 Name: CustomCallBg
 
-Package: com.iosdump.customccbg
-Version: 0.0.1
+Package: com.iosdump.customcallbg
+Version: 0.0.6
 Architecture: iphoneos-arm64
 Maintainer: iosdump
-Installed-Size: 388
+Installed-Size: 764
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.customccbg_0.0.1_iphoneos-arm64.deb
-Size: 47200
-MD5sum: e7822a620b5e9053c7cadd308f8db245
-SHA1: 1da91e0b614caf220c8a13d02c47d5ee73ddd31b
-SHA256: 4d86b21c9604c0a076d7f4d00b0a9886c66a88c7ee3be5451a39808c4e60a4b2
+Filename: ./debs/com.iosdump.customcallbg_0.0.6_iphoneos-arm64.deb
+Size: 69734
+MD5sum: fc37959ebfe5a073fd3dafce64148c50
+SHA1: 955c7729c7a378b1cd3ccb4d69af98da40c528d0
+SHA256: 333760a89b0ae242c097dcfe7e320562b42da519da9b3b9abdaf78fb2d90f592
 Section: Tweaks
-Description: iOS 14-17 控制中心背景自定义
+Description: iOS 14-17 自定义来去电背景插件
 Author: iosdump
-Name: CustomCCBg
+Name: CustomCallBg
 
 Package: com.iosdump.customccbg
 Version: 0.0.1
@@ -2153,6 +2137,22 @@ Size: 45428
 MD5sum: 534f800674465fee4943f6d750d1d8fc
 SHA1: 7f69c1e9978c3b15be082364226cef901d2d0195
 SHA256: 6d551df73e614d5f3edfef8fecf19a8737c9100a250fbc71984139891adb8a1e
+Section: Tweaks
+Description: iOS 14-17 控制中心背景自定义
+Author: iosdump
+Name: CustomCCBg
+
+Package: com.iosdump.customccbg
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: iosdump
+Installed-Size: 388
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.iosdump.customccbg_0.0.1_iphoneos-arm64.deb
+Size: 47200
+MD5sum: e7822a620b5e9053c7cadd308f8db245
+SHA1: 1da91e0b614caf220c8a13d02c47d5ee73ddd31b
+SHA256: 4d86b21c9604c0a076d7f4d00b0a9886c66a88c7ee3be5451a39808c4e60a4b2
 Section: Tweaks
 Description: iOS 14-17 控制中心背景自定义
 Author: iosdump
@@ -2176,22 +2176,6 @@ Name: CustomCCBg
 
 Package: com.iosdump.customccbg
 Version: 0.0.3
-Architecture: iphoneos-arm64e
-Maintainer: iosdump
-Installed-Size: 420
-Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.customccbg_0.0.3_iphoneos-arm64e.deb
-Size: 47740
-MD5sum: f54186316bf22dd144cc879aa41e272b
-SHA1: 1bb8452618cc0f49871a05e8db5a3e91a9a9b2f8
-SHA256: 940a9c3bedd726cb427e4ba4bf388a70234ca5a548e3a155eaccc1f6acadb135
-Section: Tweaks
-Description: iOS 14-17 控制中心背景自定义
-Author: iosdump
-Name: CustomCCBg
-
-Package: com.iosdump.customccbg
-Version: 0.0.3
 Architecture: iphoneos-arm
 Maintainer: iosdump
 Installed-Size: 420
@@ -2201,6 +2185,22 @@ Size: 49696
 MD5sum: 022c488fb65fcbdd58b9da3835b05a57
 SHA1: 63893d7bf386258bd9c3c31c38cfb84757f286f9
 SHA256: d59fdead64c9591d24f746ebf7282d2d0397bde96a93cbccca2331931bc94861
+Section: Tweaks
+Description: iOS 14-17 控制中心背景自定义
+Author: iosdump
+Name: CustomCCBg
+
+Package: com.iosdump.customccbg
+Version: 0.0.3
+Architecture: iphoneos-arm64e
+Maintainer: iosdump
+Installed-Size: 420
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.iosdump.customccbg_0.0.3_iphoneos-arm64e.deb
+Size: 47740
+MD5sum: f54186316bf22dd144cc879aa41e272b
+SHA1: 1bb8452618cc0f49871a05e8db5a3e91a9a9b2f8
+SHA256: 940a9c3bedd726cb427e4ba4bf388a70234ca5a548e3a155eaccc1f6acadb135
 Section: Tweaks
 Description: iOS 14-17 控制中心背景自定义
 Author: iosdump
@@ -2224,15 +2224,15 @@ Name: CustomCCBg
 
 Package: com.iosdump.customvpnicon
 Version: 0.1
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm
 Maintainer: iosdump
 Installed-Size: 408
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.customvpnicon_0.1_iphoneos-arm64e.deb
-Size: 37176
-MD5sum: 2d3a3b6f9a932e474367566f7186a4a9
-SHA1: 5402c97864313898bdd5c8827a6d427496fa262f
-SHA256: 3b8374293a1d92a34c2fac5650d3bae86ad651b6a6149629866ed45cb1cec078
+Filename: ./debs/com.iosdump.customvpnicon_0.1_iphoneos-arm.deb
+Size: 38988
+MD5sum: 3c087ae2b0554b90e5fd101f93cb835e
+SHA1: 3b0a94a5b30963da2f48d77b8c7d7a6193ae0d55
+SHA256: c22eb1f98b1626fc4e68310d0f11f594ce44675320499d2d92c68f824913df27
 Section: Tweaks
 Description: iOS 14-17 自定义VPN图标
 Author: iosdump
@@ -2256,34 +2256,19 @@ Name: CustomVpnIcon
 
 Package: com.iosdump.customvpnicon
 Version: 0.1
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64e
 Maintainer: iosdump
 Installed-Size: 408
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.customvpnicon_0.1_iphoneos-arm.deb
-Size: 38988
-MD5sum: 3c087ae2b0554b90e5fd101f93cb835e
-SHA1: 3b0a94a5b30963da2f48d77b8c7d7a6193ae0d55
-SHA256: c22eb1f98b1626fc4e68310d0f11f594ce44675320499d2d92c68f824913df27
+Filename: ./debs/com.iosdump.customvpnicon_0.1_iphoneos-arm64e.deb
+Size: 37176
+MD5sum: 2d3a3b6f9a932e474367566f7186a4a9
+SHA1: 5402c97864313898bdd5c8827a6d427496fa262f
+SHA256: 3b8374293a1d92a34c2fac5650d3bae86ad651b6a6149629866ed45cb1cec078
 Section: Tweaks
 Description: iOS 14-17 自定义VPN图标
 Author: iosdump
 Name: CustomVpnIcon
-
-Package: com.iosdump.filzacarplugin
-Version: 1.0.0
-Architecture: iphoneos-arm64
-Maintainer: iosdump
-Installed-Size: 10644
-Filename: ./debs/com.iosdump.filzacarplugin_1.0.0_iphoneos-arm64.deb
-Size: 5421184
-MD5sum: 3d14d1a1c533f49dc6dcc88ad23b1e55
-SHA1: 77206928fc18ae50a21a2357be9703a6c76cb99b
-SHA256: fedf800f3de6eed4d9f683e9cdae4b5eee076a27c46c540a2efb0bfbf459c87d
-Section: Tweaks
-Description: 提取与修改 Assets.car 资源 (Filza 插件)
-Author: iosdump
-Name: FilzaCarPlugin
 
 Package: com.iosdump.filzacarplugin
 Version: 1.0.0
@@ -2296,6 +2281,21 @@ Size: 21339848
 MD5sum: 4db3207708255ca792ac6a15e31a0e0c
 SHA1: ae2f72ad878f8b0c188a5bb8c9f324b0a96acd25
 SHA256: 5e8742acda5c9526602e0d0223f4fa125c5635861f024da4456f6dba487f0cf3
+Section: Tweaks
+Description: 提取与修改 Assets.car 资源 (Filza 插件)
+Author: iosdump
+Name: FilzaCarPlugin
+
+Package: com.iosdump.filzacarplugin
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: iosdump
+Installed-Size: 10644
+Filename: ./debs/com.iosdump.filzacarplugin_1.0.0_iphoneos-arm64.deb
+Size: 5421184
+MD5sum: 3d14d1a1c533f49dc6dcc88ad23b1e55
+SHA1: 77206928fc18ae50a21a2357be9703a6c76cb99b
+SHA256: fedf800f3de6eed4d9f683e9cdae4b5eee076a27c46c540a2efb0bfbf459c87d
 Section: Tweaks
 Description: 提取与修改 Assets.car 资源 (Filza 插件)
 Author: iosdump
@@ -2317,22 +2317,6 @@ Name: Filza Open (shell)
 
 Package: com.iosdump.freegrid
 Version: 0.0.1
-Architecture: iphoneos-arm64e
-Maintainer: iosdump
-Installed-Size: 204
-Depends: mobilesubstrate, firmware (>= 14.0)
-Filename: ./debs/com.iosdump.freegrid_0.0.1_iphoneos-arm64e.deb
-Size: 13756
-MD5sum: 0dcfc05b194e7dd11076b2be1e5b60d0
-SHA1: 8024317c2d6d96798e4dd6c4a0885d1cb9047024
-SHA256: 371982b8adc93bf9432e3f61e651eb377b7c5a7582b6e42a628da54d9d94df99
-Section: Tweaks
-Description: 桌面图标随意摆放，仅支持 iOS 17
-Author: iosdump
-Name: FreeGrid
-
-Package: com.iosdump.freegrid
-Version: 0.0.1
 Architecture: iphoneos-arm64
 Maintainer: iosdump
 Installed-Size: 204
@@ -2342,6 +2326,22 @@ Size: 13832
 MD5sum: 703c5c27625dc6921c9b8a491b68f334
 SHA1: d726924e3f0b1c1610dc8d51dab048f0f634508e
 SHA256: c8976595914d154264f45c752f6e05ea9b22c1e9fc6de8b0746f4b31a19934a0
+Section: Tweaks
+Description: 桌面图标随意摆放，仅支持 iOS 17
+Author: iosdump
+Name: FreeGrid
+
+Package: com.iosdump.freegrid
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: iosdump
+Installed-Size: 204
+Depends: mobilesubstrate, firmware (>= 14.0)
+Filename: ./debs/com.iosdump.freegrid_0.0.1_iphoneos-arm64e.deb
+Size: 13756
+MD5sum: 0dcfc05b194e7dd11076b2be1e5b60d0
+SHA1: 8024317c2d6d96798e4dd6c4a0885d1cb9047024
+SHA256: 371982b8adc93bf9432e3f61e651eb377b7c5a7582b6e42a628da54d9d94df99
 Section: Tweaks
 Description: 桌面图标随意摆放，仅支持 iOS 17
 Author: iosdump
@@ -2365,22 +2365,6 @@ Name: 后台一键清理
 
 Package: com.iosdump.hotaiqingli
 Version: 0.0.2
-Architecture: iphoneos-arm
-Maintainer: iosdump
-Installed-Size: 240
-Depends: mobilesubstrate
-Filename: ./debs/com.iosdump.hotaiqingli_0.0.2_iphoneos-arm.deb
-Size: 24446
-MD5sum: 2090734ebd6d805c4abc21e5c09d7a8c
-SHA1: 8d377941a4138f883f3661eea32abac59959a2ba
-SHA256: b38a62a59da0b3067ccc3d4ceedc753b7309692fbfb79c9cacd44db03ea87495
-Section: Tweaks
-Description: 后台一键清理，无设置，可下拉锁定。支持iOS14-17
-Author: iosdump
-Name: 后台一键清理
-
-Package: com.iosdump.hotaiqingli
-Version: 0.0.2
 Architecture: iphoneos-arm64
 Maintainer: iosdump
 Installed-Size: 240
@@ -2390,6 +2374,22 @@ Size: 24524
 MD5sum: 4ae24e99c47a1d4043ce14a178769b93
 SHA1: f62ecd2c2b9c9b5cd6ca368551c746f93209f85e
 SHA256: 0f2d96e67e02b7f6add32e5d058b3cca58dd116751cd561516611f4c122f7988
+Section: Tweaks
+Description: 后台一键清理，无设置，可下拉锁定。支持iOS14-17
+Author: iosdump
+Name: 后台一键清理
+
+Package: com.iosdump.hotaiqingli
+Version: 0.0.2
+Architecture: iphoneos-arm
+Maintainer: iosdump
+Installed-Size: 240
+Depends: mobilesubstrate
+Filename: ./debs/com.iosdump.hotaiqingli_0.0.2_iphoneos-arm.deb
+Size: 24446
+MD5sum: 2090734ebd6d805c4abc21e5c09d7a8c
+SHA1: 8d377941a4138f883f3661eea32abac59959a2ba
+SHA256: b38a62a59da0b3067ccc3d4ceedc753b7309692fbfb79c9cacd44db03ea87495
 Section: Tweaks
 Description: 后台一键清理，无设置，可下拉锁定。支持iOS14-17
 Author: iosdump
@@ -2413,22 +2413,6 @@ Name: JumpSelect
 
 Package: com.iosdump.jumpselect
 Version: 0.0.3
-Architecture: iphoneos-arm64e
-Maintainer: iosdump
-Installed-Size: 444
-Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.jumpselect_0.0.3_iphoneos-arm64e.deb
-Size: 49968
-MD5sum: 9794d74b10c76f3963a2274581ca0ee7
-SHA1: f2a97ed5349ff946afa9a6f703e524aa03349489
-SHA256: f3f93dc0cd5635119eb93c602f0326264847b9b9e4720dd7442fb5a7dd42d200
-Section: Tweaks
-Description: iOS 14-17 App跳转拦截重定向选择器。
-Author: iosdump
-Name: JumpSelect
-
-Package: com.iosdump.jumpselect
-Version: 0.0.3
 Architecture: iphoneos-arm64
 Maintainer: iosdump
 Installed-Size: 444
@@ -2438,6 +2422,22 @@ Size: 51098
 MD5sum: 3c53ae62a53379418ba9274294c0bf80
 SHA1: a69d6b688f26795ed35bdd30eaa9840d0a629e36
 SHA256: eec30450acfe0730a4182fd00ca5db666262870d0dbd8db8839779215a7321e4
+Section: Tweaks
+Description: iOS 14-17 App跳转拦截重定向选择器。
+Author: iosdump
+Name: JumpSelect
+
+Package: com.iosdump.jumpselect
+Version: 0.0.3
+Architecture: iphoneos-arm64e
+Maintainer: iosdump
+Installed-Size: 444
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.iosdump.jumpselect_0.0.3_iphoneos-arm64e.deb
+Size: 49968
+MD5sum: 9794d74b10c76f3963a2274581ca0ee7
+SHA1: f2a97ed5349ff946afa9a6f703e524aa03349489
+SHA256: f3f93dc0cd5635119eb93c602f0326264847b9b9e4720dd7442fb5a7dd42d200
 Section: Tweaks
 Description: iOS 14-17 App跳转拦截重定向选择器。
 Author: iosdump
@@ -2541,15 +2541,15 @@ Name: JumpSelect
 
 Package: com.iosdump.jumpselect
 Version: 1.2
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm
 Maintainer: iosdump
-Installed-Size: 492
+Installed-Size: 508
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.jumpselect_1.2_iphoneos-arm64e.deb
-Size: 63276
-MD5sum: 206331261da25e8885e575a80a68cf48
-SHA1: 29a4b787cc52f5c3fadf2bc72477238370f0cec3
-SHA256: 6b8b40c1c11e02c4467d4953a1ab0587f1bfe3975916c52bb9ef1a8a19e009cb
+Filename: ./debs/com.iosdump.jumpselect_1.2_iphoneos-arm.deb
+Size: 64194
+MD5sum: 65f4a49a4926b1f283f8a8abc6068985
+SHA1: 741f6b5a2dbfa55a94f5bba4a3444430ea4fcdc7
+SHA256: d0069b6e734197d95fa64242c6b71b91df58a651dd7c338b1f2286a23e9495b7
 Section: Tweaks
 Description: 应用跳转拦截重定向选择器，支持 iOS 14-17 所有越狱，插件仅支持应用之间 URL Scheme / Universal Links 拦截跳转
 Author: iosdump
@@ -2573,33 +2573,17 @@ Name: JumpSelect
 
 Package: com.iosdump.jumpselect
 Version: 1.2
-Architecture: iphoneos-arm
-Maintainer: iosdump
-Installed-Size: 508
-Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.jumpselect_1.2_iphoneos-arm.deb
-Size: 64194
-MD5sum: 65f4a49a4926b1f283f8a8abc6068985
-SHA1: 741f6b5a2dbfa55a94f5bba4a3444430ea4fcdc7
-SHA256: d0069b6e734197d95fa64242c6b71b91df58a651dd7c338b1f2286a23e9495b7
-Section: Tweaks
-Description: 应用跳转拦截重定向选择器，支持 iOS 14-17 所有越狱，插件仅支持应用之间 URL Scheme / Universal Links 拦截跳转
-Author: iosdump
-Name: JumpSelect
-
-Package: com.iosdump.jumpselect
-Version: 1.3
 Architecture: iphoneos-arm64e
 Maintainer: iosdump
-Installed-Size: 612
+Installed-Size: 492
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.jumpselect_1.3_iphoneos-arm64e.deb
-Size: 98830
-MD5sum: 2117af6795e6a197fa4958c0bf9d1bf0
-SHA1: 4e73628bea066aaa90df765baaa8735b79418e99
-SHA256: 344ac4587d90e291916a42ca0eaf54e63ef724e46c4c7882235d3c6d7a4c5758
+Filename: ./debs/com.iosdump.jumpselect_1.2_iphoneos-arm64e.deb
+Size: 63276
+MD5sum: 206331261da25e8885e575a80a68cf48
+SHA1: 29a4b787cc52f5c3fadf2bc72477238370f0cec3
+SHA256: 6b8b40c1c11e02c4467d4953a1ab0587f1bfe3975916c52bb9ef1a8a19e009cb
 Section: Tweaks
-Description: 应用跳转拦截重定向选择器，支持 iOS 14-17 所有越狱
+Description: 应用跳转拦截重定向选择器，支持 iOS 14-17 所有越狱，插件仅支持应用之间 URL Scheme / Universal Links 拦截跳转
 Author: iosdump
 Name: JumpSelect
 
@@ -2635,6 +2619,22 @@ Description: 应用跳转拦截重定向选择器，支持 iOS 14-17 所有越�
 Author: iosdump
 Name: JumpSelect
 
+Package: com.iosdump.jumpselect
+Version: 1.3
+Architecture: iphoneos-arm64e
+Maintainer: iosdump
+Installed-Size: 612
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.iosdump.jumpselect_1.3_iphoneos-arm64e.deb
+Size: 98830
+MD5sum: 2117af6795e6a197fa4958c0bf9d1bf0
+SHA1: 4e73628bea066aaa90df765baaa8735b79418e99
+SHA256: 344ac4587d90e291916a42ca0eaf54e63ef724e46c4c7882235d3c6d7a4c5758
+Section: Tweaks
+Description: 应用跳转拦截重定向选择器，支持 iOS 14-17 所有越狱
+Author: iosdump
+Name: JumpSelect
+
 Package: com.iosdump.memorycontrol
 Version: 0.0.2
 Architecture: iphoneos-arm64e
@@ -2646,22 +2646,6 @@ Size: 70678
 MD5sum: f0ca5959a1b5a4ae401fcabd9a689093
 SHA1: 7cce1500831e09fa4c3507cf2576152b3c700eb4
 SHA256: e2818f87cb406affc6276df09b9e0b852be9f4a3db76ecd995e7ef73b2eadf52
-Section: Tweaks
-Description: iOS 14-17 进程内存与优先级调整
-Author: iosdump
-Name: MemoryControlX
-
-Package: com.iosdump.memorycontrol
-Version: 0.0.2
-Architecture: iphoneos-arm64
-Maintainer: iosdump
-Installed-Size: 676
-Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.memorycontrol_0.0.2_iphoneos-arm64.deb
-Size: 72390
-MD5sum: a5c7a0d8451a37af24afc19552e4a726
-SHA1: c5db9787d3209fbc65c98d85d231cea972b290d9
-SHA256: 79ee370c001ae4af51946ef2e4b0479caa60ccc25462dafbd51d93cc606accf4
 Section: Tweaks
 Description: iOS 14-17 进程内存与优先级调整
 Author: iosdump
@@ -2684,16 +2668,16 @@ Author: iosdump
 Name: MemoryControlX
 
 Package: com.iosdump.memorycontrol
-Version: 0.2.1
-Architecture: iphoneos-arm64e
+Version: 0.0.2
+Architecture: iphoneos-arm64
 Maintainer: iosdump
-Installed-Size: 692
+Installed-Size: 676
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.memorycontrol_0.2.1_iphoneos-arm64e.deb
-Size: 75780
-MD5sum: b2cdb2bb8f743eb71ca863122cf00e34
-SHA1: 943ce452d99381d44bbc7a4da6779ee218b69803
-SHA256: 4b469f9de438aac1d56ce3f3fbf7a76dd74786661fbcea9386fd619d4c32cd79
+Filename: ./debs/com.iosdump.memorycontrol_0.0.2_iphoneos-arm64.deb
+Size: 72390
+MD5sum: a5c7a0d8451a37af24afc19552e4a726
+SHA1: c5db9787d3209fbc65c98d85d231cea972b290d9
+SHA256: 79ee370c001ae4af51946ef2e4b0479caa60ccc25462dafbd51d93cc606accf4
 Section: Tweaks
 Description: iOS 14-17 进程内存与优先级调整
 Author: iosdump
@@ -2717,6 +2701,22 @@ Name: MemoryControlX
 
 Package: com.iosdump.memorycontrol
 Version: 0.2.1
+Architecture: iphoneos-arm64e
+Maintainer: iosdump
+Installed-Size: 692
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.iosdump.memorycontrol_0.2.1_iphoneos-arm64e.deb
+Size: 75780
+MD5sum: b2cdb2bb8f743eb71ca863122cf00e34
+SHA1: 943ce452d99381d44bbc7a4da6779ee218b69803
+SHA256: 4b469f9de438aac1d56ce3f3fbf7a76dd74786661fbcea9386fd619d4c32cd79
+Section: Tweaks
+Description: iOS 14-17 进程内存与优先级调整
+Author: iosdump
+Name: MemoryControlX
+
+Package: com.iosdump.memorycontrol
+Version: 0.2.1
 Architecture: iphoneos-arm64
 Maintainer: iosdump
 Installed-Size: 708
@@ -2726,6 +2726,22 @@ Size: 77320
 MD5sum: 3a5c42be8c05fcdef393345406d7b70b
 SHA1: 996be3f9ba8ae058e1d0f3cb25c2d5357e9eaa41
 SHA256: d9bc66b110ef491e3a2a710a7113d02faf6b1873a5a5d47543bef6a0e3173aa9
+Section: Tweaks
+Description: iOS 14-17 进程内存与优先级调整
+Author: iosdump
+Name: MemoryControlX
+
+Package: com.iosdump.memorycontrol
+Version: 0.8.8
+Architecture: iphoneos-arm
+Maintainer: iosdump
+Installed-Size: 708
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.iosdump.memorycontrol_0.8.8_iphoneos-arm.deb
+Size: 79376
+MD5sum: bd65003eeee1d6d2ebd39204f45b868d
+SHA1: 74135ebcc7d51f7af7c9115de23dd7a541ede65f
+SHA256: 5f677025374e165262392c23a612526de6825f85ab163cc41100366dee7615a5
 Section: Tweaks
 Description: iOS 14-17 进程内存与优先级调整
 Author: iosdump
@@ -2758,22 +2774,6 @@ Size: 76860
 MD5sum: 753f7f8353bbf13eaac4af8bd8cd4b32
 SHA1: 70ab9b0987018cfab50e00382bc7b6deafc08267
 SHA256: 993b07fa03228d6e922a0c75b57d948738093066701378036e7c6987520ec8ae
-Section: Tweaks
-Description: iOS 14-17 进程内存与优先级调整
-Author: iosdump
-Name: MemoryControlX
-
-Package: com.iosdump.memorycontrol
-Version: 0.8.8
-Architecture: iphoneos-arm
-Maintainer: iosdump
-Installed-Size: 708
-Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.memorycontrol_0.8.8_iphoneos-arm.deb
-Size: 79376
-MD5sum: bd65003eeee1d6d2ebd39204f45b868d
-SHA1: 74135ebcc7d51f7af7c9115de23dd7a541ede65f
-SHA256: 5f677025374e165262392c23a612526de6825f85ab163cc41100366dee7615a5
 Section: Tweaks
 Description: iOS 14-17 进程内存与优先级调整
 Author: iosdump
@@ -2829,15 +2829,15 @@ Name: MemoryControlX
 
 Package: com.iosdump.memorycontrol
 Version: 1.2
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64
 Maintainer: iosdump
 Installed-Size: 780
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.memorycontrol_1.2_iphoneos-arm.deb
-Size: 92228
-MD5sum: c708bfbddc3f1d64d4b697c54acc0241
-SHA1: 27caf5cc3f824b479d660475fdc192b2532daaed
-SHA256: 88a15c0a5043af709d08d2ffd269a93950f65b475281c824a5df6346b86ac825
+Filename: ./debs/com.iosdump.memorycontrol_1.2_iphoneos-arm64.deb
+Size: 91920
+MD5sum: f7366ef2bf8a5234bf7da3aba18e8f72
+SHA1: 6e0d93cd9ff1f19e4a242761a9aa1c0277cc8f0d
+SHA256: fcf54419cb83fe1317e515861df868b123d28f211ea9e62c0b91ddb06aee9d99
 Section: Tweaks
 Description: iOS 14-17 进程内存与优先级调整
 Author: iosdump
@@ -2861,15 +2861,15 @@ Name: MemoryControlX
 
 Package: com.iosdump.memorycontrol
 Version: 1.2
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm
 Maintainer: iosdump
 Installed-Size: 780
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.memorycontrol_1.2_iphoneos-arm64.deb
-Size: 91920
-MD5sum: f7366ef2bf8a5234bf7da3aba18e8f72
-SHA1: 6e0d93cd9ff1f19e4a242761a9aa1c0277cc8f0d
-SHA256: fcf54419cb83fe1317e515861df868b123d28f211ea9e62c0b91ddb06aee9d99
+Filename: ./debs/com.iosdump.memorycontrol_1.2_iphoneos-arm.deb
+Size: 92228
+MD5sum: c708bfbddc3f1d64d4b697c54acc0241
+SHA1: 27caf5cc3f824b479d660475fdc192b2532daaed
+SHA256: 88a15c0a5043af709d08d2ffd269a93950f65b475281c824a5df6346b86ac825
 Section: Tweaks
 Description: iOS 14-17 进程内存与优先级调整
 Author: iosdump
@@ -2877,15 +2877,15 @@ Name: MemoryControlX
 
 Package: com.iosdump.memorycontrol
 Version: 1.3
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm
 Maintainer: iosdump
 Installed-Size: 780
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.memorycontrol_1.3_iphoneos-arm64.deb
-Size: 91722
-MD5sum: 878546171bc837a525a725b2f7517a6e
-SHA1: f3aaaa2c42ba72249a295cbb9d5a154d5455f5a8
-SHA256: db8956dc922f5bd1b7eefdb7e30a7969daff9abb6a4780e6cb62ca9dd2f1ffd4
+Filename: ./debs/com.iosdump.memorycontrol_1.3_iphoneos-arm.deb
+Size: 92030
+MD5sum: ba5755b2c0832d94f937b6c3aa312cf8
+SHA1: 903c361807983fd8c20a7ada8d1c924852e33985
+SHA256: d87b1a110f54d9da9d294052cc564856d23f3619d23e6997ba31d340abf7909d
 Section: Tweaks
 Description: iOS 14-17 进程内存与优先级调整
 Author: iosdump
@@ -2909,35 +2909,19 @@ Name: MemoryControlX
 
 Package: com.iosdump.memorycontrol
 Version: 1.3
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64
 Maintainer: iosdump
 Installed-Size: 780
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.memorycontrol_1.3_iphoneos-arm.deb
-Size: 92030
-MD5sum: ba5755b2c0832d94f937b6c3aa312cf8
-SHA1: 903c361807983fd8c20a7ada8d1c924852e33985
-SHA256: d87b1a110f54d9da9d294052cc564856d23f3619d23e6997ba31d340abf7909d
+Filename: ./debs/com.iosdump.memorycontrol_1.3_iphoneos-arm64.deb
+Size: 91722
+MD5sum: 878546171bc837a525a725b2f7517a6e
+SHA1: f3aaaa2c42ba72249a295cbb9d5a154d5455f5a8
+SHA256: db8956dc922f5bd1b7eefdb7e30a7969daff9abb6a4780e6cb62ca9dd2f1ffd4
 Section: Tweaks
 Description: iOS 14-17 进程内存与优先级调整
 Author: iosdump
 Name: MemoryControlX
-
-Package: com.iosdump.neofont
-Version: 0.0.1
-Architecture: iphoneos-arm64e
-Maintainer: iosdump
-Installed-Size: 396
-Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.neofont_0.0.1_iphoneos-arm64e.deb
-Size: 32080
-MD5sum: 1a82b3bc74ee00d42927e5076f2ce941
-SHA1: bb858535a6ecbf0c6f82e6d9465767f2610e135c
-SHA256: efa38f1d0cc41370d4e060a7baa26d040c80a4b9187e1e1c016a28fed3311bb7
-Section: Tweaks
-Description: iOS 14-17+ 免挂载修改系统字体
-Author: iosdump
-Name: NeoFont
 
 Package: com.iosdump.neofont
 Version: 0.0.1
@@ -2971,17 +2955,33 @@ Description: iOS 14-17+ 免挂载修改系统字体
 Author: iosdump
 Name: NeoFont
 
+Package: com.iosdump.neofont
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: iosdump
+Installed-Size: 396
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.iosdump.neofont_0.0.1_iphoneos-arm64e.deb
+Size: 32080
+MD5sum: 1a82b3bc74ee00d42927e5076f2ce941
+SHA1: bb858535a6ecbf0c6f82e6d9465767f2610e135c
+SHA256: efa38f1d0cc41370d4e060a7baa26d040c80a4b9187e1e1c016a28fed3311bb7
+Section: Tweaks
+Description: iOS 14-17+ 免挂载修改系统字体
+Author: iosdump
+Name: NeoFont
+
 Package: com.iosdump.screenrecordnostatusbar
 Version: 0.1
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm
 Maintainer: iosdump
 Installed-Size: 168
 Depends: mobilesubstrate
-Filename: ./debs/com.iosdump.screenrecordnostatusbar_0.1_iphoneos-arm64e.deb
-Size: 5508
-MD5sum: ddd638cd6fd95662c0ad823344ee3ce0
-SHA1: bf12a3afc98b121f12c5fb26b919b937b05beb32
-SHA256: 77f481e8b5e9015a7b8ec0854fcc161ee09b8d74db6e531b28e073dc6dbdf92c
+Filename: ./debs/com.iosdump.screenrecordnostatusbar_0.1_iphoneos-arm.deb
+Size: 5482
+MD5sum: 83d19356384d75989fad3a7f38858511
+SHA1: d5c536d46e8d024783de8aa807bda7d96a6289f5
+SHA256: fd05ec67510dc6d9f23bd308e06906388bd2837b57bdcd144a58fa8dab0e0d1d
 Section: Tweaks
 Description: iOS 14-17 录屏时全程隐藏状态栏，无设置项（防止一些人盯着敏感的状态栏猜用户）。
 Author: iosdump
@@ -3005,35 +3005,19 @@ Name: ScreenRecordNoStatusBar
 
 Package: com.iosdump.screenrecordnostatusbar
 Version: 0.1
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64e
 Maintainer: iosdump
 Installed-Size: 168
 Depends: mobilesubstrate
-Filename: ./debs/com.iosdump.screenrecordnostatusbar_0.1_iphoneos-arm.deb
-Size: 5482
-MD5sum: 83d19356384d75989fad3a7f38858511
-SHA1: d5c536d46e8d024783de8aa807bda7d96a6289f5
-SHA256: fd05ec67510dc6d9f23bd308e06906388bd2837b57bdcd144a58fa8dab0e0d1d
+Filename: ./debs/com.iosdump.screenrecordnostatusbar_0.1_iphoneos-arm64e.deb
+Size: 5508
+MD5sum: ddd638cd6fd95662c0ad823344ee3ce0
+SHA1: bf12a3afc98b121f12c5fb26b919b937b05beb32
+SHA256: 77f481e8b5e9015a7b8ec0854fcc161ee09b8d74db6e531b28e073dc6dbdf92c
 Section: Tweaks
 Description: iOS 14-17 录屏时全程隐藏状态栏，无设置项（防止一些人盯着敏感的状态栏猜用户）。
 Author: iosdump
 Name: ScreenRecordNoStatusBar
-
-Package: com.iosdump.screenshotnostatusbar
-Version: 0.1
-Architecture: iphoneos-arm64
-Maintainer: iosdump
-Installed-Size: 168
-Depends: mobilesubstrate
-Filename: ./debs/com.iosdump.screenshotnostatusbar_0.1_iphoneos-arm64.deb
-Size: 5128
-MD5sum: 5592b6703a951f60fb730565f55f1f78
-SHA1: 19d50342d0ad2cce9ece5f5c7cf49d205862b97a
-SHA256: 93c48555ed6b2f21e2a0b4e4087fc073dfd2c710ac4a6ae320612abc38671969
-Section: Tweaks
-Description: iOS 14-17 截图时隐藏状态栏，无设置项（可防止一些人盯着敏感的状态栏猜用户）。
-Author: iosdump
-Name: ScreenshotNoStatusBar
 
 Package: com.iosdump.screenshotnostatusbar
 Version: 0.1
@@ -3067,24 +3051,21 @@ Description: iOS 14-17 截图时隐藏状态栏，无设置项（可防止一些
 Author: iosdump
 Name: ScreenshotNoStatusBar
 
-Package: com.iosdump.sfsymbolreplacer
-Version: 1.0.9
-Architecture: iphoneos-arm
+Package: com.iosdump.screenshotnostatusbar
+Version: 0.1
+Architecture: iphoneos-arm64
 Maintainer: iosdump
-Installed-Size: 848
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), preferenceloader
-Conflicts: com.zxms.sfsymbolreplacer
-Replaces: com.zxms.sfsymbolreplacer
-Provides: com.zxms.sfsymbolreplacer
-Filename: ./debs/com.iosdump.sfsymbolreplacer_1.0.9_iphoneos-arm.deb
-Size: 112068
-MD5sum: b2a47b76b521666edb6c484274ad9095
-SHA1: 1fff0618fc7e7886291f42aef0825c97c1f9a8f7
-SHA256: 5a7f7a51e61b93bf9cca0a2e8d8acca78de9676f32686cc2f5e63ffdf91791bf
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: ./debs/com.iosdump.screenshotnostatusbar_0.1_iphoneos-arm64.deb
+Size: 5128
+MD5sum: 5592b6703a951f60fb730565f55f1f78
+SHA1: 19d50342d0ad2cce9ece5f5c7cf49d205862b97a
+SHA256: 93c48555ed6b2f21e2a0b4e4087fc073dfd2c710ac4a6ae320612abc38671969
 Section: Tweaks
-Description: 替换系统 SF 图标。
+Description: iOS 14-17 截图时隐藏状态栏，无设置项（可防止一些人盯着敏感的状态栏猜用户）。
 Author: iosdump
-Name: SF 图标替换
+Name: ScreenshotNoStatusBar
 
 Package: com.iosdump.sfsymbolreplacer
 Version: 1.0.9
@@ -3124,6 +3105,41 @@ Description: 替换系统 SF 图标。
 Author: iosdump
 Name: SF 图标替换
 
+Package: com.iosdump.sfsymbolreplacer
+Version: 1.0.9
+Architecture: iphoneos-arm
+Maintainer: iosdump
+Installed-Size: 848
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), preferenceloader
+Conflicts: com.zxms.sfsymbolreplacer
+Replaces: com.zxms.sfsymbolreplacer
+Provides: com.zxms.sfsymbolreplacer
+Filename: ./debs/com.iosdump.sfsymbolreplacer_1.0.9_iphoneos-arm.deb
+Size: 112068
+MD5sum: b2a47b76b521666edb6c484274ad9095
+SHA1: 1fff0618fc7e7886291f42aef0825c97c1f9a8f7
+SHA256: 5a7f7a51e61b93bf9cca0a2e8d8acca78de9676f32686cc2f5e63ffdf91791bf
+Section: Tweaks
+Description: 替换系统 SF 图标。
+Author: iosdump
+Name: SF 图标替换
+
+Package: com.iosdump.shellx
+Version: 0.0.2
+Architecture: iphoneos-arm
+Maintainer: iosdump
+Installed-Size: 576
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.iosdump.shellx_0.0.2_iphoneos-arm.deb
+Size: 72484
+MD5sum: 1bb57c2c1f6f57a4a5168d0f9e499d3a
+SHA1: 62d0bb55a72b8bd7e7e22e6c654350c4688eb1c3
+SHA256: d98fc3edc292c719e016e8b64fb7f7174d7276c2ff4f0d1ce5209adbe44558c1
+Section: Tweaks
+Description: 录屏/截图，自动套壳、水印工具，支持iOS14-17所有越狱
+Author: iosdump
+Name: SHELLX
+
 Package: com.iosdump.shellx
 Version: 0.0.2
 Architecture: iphoneos-arm64
@@ -3157,32 +3173,16 @@ Author: iosdump
 Name: SHELLX
 
 Package: com.iosdump.shellx
-Version: 0.0.2
-Architecture: iphoneos-arm
-Maintainer: iosdump
-Installed-Size: 576
-Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.shellx_0.0.2_iphoneos-arm.deb
-Size: 72484
-MD5sum: 1bb57c2c1f6f57a4a5168d0f9e499d3a
-SHA1: 62d0bb55a72b8bd7e7e22e6c654350c4688eb1c3
-SHA256: d98fc3edc292c719e016e8b64fb7f7174d7276c2ff4f0d1ce5209adbe44558c1
-Section: Tweaks
-Description: 录屏/截图，自动套壳、水印工具，支持iOS14-17所有越狱
-Author: iosdump
-Name: SHELLX
-
-Package: com.iosdump.shellx
 Version: 0.0.3
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64e
 Maintainer: iosdump
 Installed-Size: 576
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.shellx_0.0.3_iphoneos-arm.deb
-Size: 73708
-MD5sum: 2f47978caf1d5a39ad4d7df3b8e29365
-SHA1: 31891bec839837278b2bc105d53002293f0a518c
-SHA256: 6057610a43834ec2742b90fbd1a6ad401a7984af338df7b448e384e960a27306
+Filename: ./debs/com.iosdump.shellx_0.0.3_iphoneos-arm64e.deb
+Size: 71910
+MD5sum: e07b70eb84a834b51290d19af7e1b8cc
+SHA1: 11a1ce8c1204bcb673b14604dd578613005bbc68
+SHA256: b8c4cde03c20755fa341ca81bc12474d721f5762ea6c993b869e67043b178ac9
 Section: Tweaks
 Description: 录屏/截图，自动套壳、水印工具，支持iOS14-17所有越狱
 Author: iosdump
@@ -3206,15 +3206,15 @@ Name: SHELLX
 
 Package: com.iosdump.shellx
 Version: 0.0.3
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm
 Maintainer: iosdump
 Installed-Size: 576
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.shellx_0.0.3_iphoneos-arm64e.deb
-Size: 71910
-MD5sum: e07b70eb84a834b51290d19af7e1b8cc
-SHA1: 11a1ce8c1204bcb673b14604dd578613005bbc68
-SHA256: b8c4cde03c20755fa341ca81bc12474d721f5762ea6c993b869e67043b178ac9
+Filename: ./debs/com.iosdump.shellx_0.0.3_iphoneos-arm.deb
+Size: 73708
+MD5sum: 2f47978caf1d5a39ad4d7df3b8e29365
+SHA1: 31891bec839837278b2bc105d53002293f0a518c
+SHA256: 6057610a43834ec2742b90fbd1a6ad401a7984af338df7b448e384e960a27306
 Section: Tweaks
 Description: 录屏/截图，自动套壳、水印工具，支持iOS14-17所有越狱
 Author: iosdump
@@ -3222,15 +3222,15 @@ Name: SHELLX
 
 Package: com.iosdump.shellx
 Version: 0.0.5
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64e
 Maintainer: iosdump
 Installed-Size: 608
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.shellx_0.0.5_iphoneos-arm.deb
-Size: 81686
-MD5sum: 290f58bf1877f8f3cc7aa696cf087242
-SHA1: 38a2d42f09d039cb49ed0bce3a8fc6fbe681d638
-SHA256: ae103c18d2b77716348763eebde1383bace2b604c19b2310db77de8ef67807cf
+Filename: ./debs/com.iosdump.shellx_0.0.5_iphoneos-arm64e.deb
+Size: 79990
+MD5sum: c6240cb0cd4aa3426e35c93f4fac2bc5
+SHA1: 73a6f8353480d6b2ecc492720ef2320c92fab5e6
+SHA256: 7b4e23fe0cda677282052b7c77071986c8bd33993622a9a288bdd3376918caff
 Section: Tweaks
 Description: 录屏/截图，自动套壳、水印工具，支持iOS14-17所有越狱
 Author: iosdump
@@ -3254,15 +3254,15 @@ Name: SHELLX
 
 Package: com.iosdump.shellx
 Version: 0.0.5
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm
 Maintainer: iosdump
 Installed-Size: 608
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.shellx_0.0.5_iphoneos-arm64e.deb
-Size: 79990
-MD5sum: c6240cb0cd4aa3426e35c93f4fac2bc5
-SHA1: 73a6f8353480d6b2ecc492720ef2320c92fab5e6
-SHA256: 7b4e23fe0cda677282052b7c77071986c8bd33993622a9a288bdd3376918caff
+Filename: ./debs/com.iosdump.shellx_0.0.5_iphoneos-arm.deb
+Size: 81686
+MD5sum: 290f58bf1877f8f3cc7aa696cf087242
+SHA1: 38a2d42f09d039cb49ed0bce3a8fc6fbe681d638
+SHA256: ae103c18d2b77716348763eebde1383bace2b604c19b2310db77de8ef67807cf
 Section: Tweaks
 Description: 录屏/截图，自动套壳、水印工具，支持iOS14-17所有越狱
 Author: iosdump
@@ -3286,22 +3286,6 @@ Name: SHELLX
 
 Package: com.iosdump.shellx
 Version: 1.0.0
-Architecture: iphoneos-arm64e
-Maintainer: iosdump
-Installed-Size: 764
-Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.shellx_1.0.0_iphoneos-arm64e.deb
-Size: 126828
-MD5sum: 63387223d12630b55d7cc16a568ba34a
-SHA1: b37b681c2a52169b24b83a92520e813015b3820b
-SHA256: 41dec083e2a72b98015f841f4d0b4dd88f73bcfcde3639127cd10eea1f1e8330
-Section: Tweaks
-Description: 录屏/截图，自动套壳、水印工具，支持iOS14-17所有越狱
-Author: iosdump
-Name: SHELLX
-
-Package: com.iosdump.shellx
-Version: 1.0.0
 Architecture: iphoneos-arm
 Maintainer: iosdump
 Installed-Size: 780
@@ -3317,16 +3301,16 @@ Author: iosdump
 Name: SHELLX
 
 Package: com.iosdump.shellx
-Version: 1.1.0
-Architecture: iphoneos-arm64
+Version: 1.0.0
+Architecture: iphoneos-arm64e
 Maintainer: iosdump
-Installed-Size: 812
+Installed-Size: 764
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.shellx_1.1.0_iphoneos-arm64.deb
-Size: 136686
-MD5sum: 09290b1e43a6c642565352f1813febba
-SHA1: 7128af2419c7e54b56a5de6ae874765f67d1f555
-SHA256: f4279c6d0b2c5283ddb6aeae8ba074ece5d7a8bcb2f4e6f35b602537d5b9ba70
+Filename: ./debs/com.iosdump.shellx_1.0.0_iphoneos-arm64e.deb
+Size: 126828
+MD5sum: 63387223d12630b55d7cc16a568ba34a
+SHA1: b37b681c2a52169b24b83a92520e813015b3820b
+SHA256: 41dec083e2a72b98015f841f4d0b4dd88f73bcfcde3639127cd10eea1f1e8330
 Section: Tweaks
 Description: 录屏/截图，自动套壳、水印工具，支持iOS14-17所有越狱
 Author: iosdump
@@ -3350,6 +3334,22 @@ Name: SHELLX
 
 Package: com.iosdump.shellx
 Version: 1.1.0
+Architecture: iphoneos-arm64
+Maintainer: iosdump
+Installed-Size: 812
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.iosdump.shellx_1.1.0_iphoneos-arm64.deb
+Size: 136686
+MD5sum: 09290b1e43a6c642565352f1813febba
+SHA1: 7128af2419c7e54b56a5de6ae874765f67d1f555
+SHA256: f4279c6d0b2c5283ddb6aeae8ba074ece5d7a8bcb2f4e6f35b602537d5b9ba70
+Section: Tweaks
+Description: 录屏/截图，自动套壳、水印工具，支持iOS14-17所有越狱
+Author: iosdump
+Name: SHELLX
+
+Package: com.iosdump.shellx
+Version: 1.1.0
 Architecture: iphoneos-arm
 Maintainer: iosdump
 Installed-Size: 812
@@ -3366,15 +3366,15 @@ Name: SHELLX
 
 Package: com.iosdump.shellx
 Version: 1.2.0
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64e
 Maintainer: iosdump
-Installed-Size: 852
+Installed-Size: 836
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.shellx_1.2.0_iphoneos-arm.deb
-Size: 142688
-MD5sum: 5da6d9db0dd6531a5a7b29fddf83d562
-SHA1: 8c4bb38c8638a14ee9b1ccb5bf996ba1bb54f1ab
-SHA256: 121b967d799263161bc96e6e6adede347ae225c831b52aaeaeda6f70a02f0a62
+Filename: ./debs/com.iosdump.shellx_1.2.0_iphoneos-arm64e.deb
+Size: 140488
+MD5sum: 8a322bc60f89a3f33811177a46152908
+SHA1: 2fd37c6fcad5db3e6270c153581ecca1e5a8c39b
+SHA256: b110c2138263f8285a9ff80cab89320f14ae95b50a56d92097453189d179a21b
 Section: Tweaks
 Description: 录屏/截图，自动套壳、水印工具，支持iOS14-17所有越狱
 Author: iosdump
@@ -3398,15 +3398,31 @@ Name: SHELLX
 
 Package: com.iosdump.shellx
 Version: 1.2.0
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm
 Maintainer: iosdump
-Installed-Size: 836
+Installed-Size: 852
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.shellx_1.2.0_iphoneos-arm64e.deb
-Size: 140488
-MD5sum: 8a322bc60f89a3f33811177a46152908
-SHA1: 2fd37c6fcad5db3e6270c153581ecca1e5a8c39b
-SHA256: b110c2138263f8285a9ff80cab89320f14ae95b50a56d92097453189d179a21b
+Filename: ./debs/com.iosdump.shellx_1.2.0_iphoneos-arm.deb
+Size: 142688
+MD5sum: 5da6d9db0dd6531a5a7b29fddf83d562
+SHA1: 8c4bb38c8638a14ee9b1ccb5bf996ba1bb54f1ab
+SHA256: 121b967d799263161bc96e6e6adede347ae225c831b52aaeaeda6f70a02f0a62
+Section: Tweaks
+Description: 录屏/截图，自动套壳、水印工具，支持iOS14-17所有越狱
+Author: iosdump
+Name: SHELLX
+
+Package: com.iosdump.shellx
+Version: 1.2.1
+Architecture: iphoneos-arm64
+Maintainer: iosdump
+Installed-Size: 868
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.iosdump.shellx_1.2.1_iphoneos-arm64.deb
+Size: 146196
+MD5sum: e4f393ac64d068544e5970f1b8c66c6f
+SHA1: 24a23c1551fd8fbee9ada34d9bd10bd4b7e484fe
+SHA256: b5edf35494da94a1a60b14e9ee50e7743e42b06050f64bcf50e9479505ec799b
 Section: Tweaks
 Description: 录屏/截图，自动套壳、水印工具，支持iOS14-17所有越狱
 Author: iosdump
@@ -3445,18 +3461,19 @@ Author: iosdump
 Name: SHELLX
 
 Package: com.iosdump.shellx
-Version: 1.2.1
-Architecture: iphoneos-arm64
+Version: 10.0.0
+Architecture: iphoneos-arm64e
 Maintainer: iosdump
-Installed-Size: 868
-Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.shellx_1.2.1_iphoneos-arm64.deb
-Size: 146196
-MD5sum: e4f393ac64d068544e5970f1b8c66c6f
-SHA1: 24a23c1551fd8fbee9ada34d9bd10bd4b7e484fe
-SHA256: b5edf35494da94a1a60b14e9ee50e7743e42b06050f64bcf50e9479505ec799b
+Installed-Size: 16160
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
+Filename: ./debs/com.iosdump.shellx_10.0.0_iphoneos-arm64e.deb
+Size: 3779740
+MD5sum: fc6af96376eab2a514179c1596ae3c2a
+SHA1: c23790adbc8d0dd2729c3a26723dae8848815bc7
+SHA256: a3c4662c0d9c268467ecf55a801bb67bbad45c614eb1077390728798390a645b
 Section: Tweaks
-Description: 录屏/截图，自动套壳、水印工具，支持iOS14-17所有越狱
+Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
 Author: iosdump
 Name: SHELLX
 
@@ -3495,17 +3512,17 @@ Author: iosdump
 Name: SHELLX
 
 Package: com.iosdump.shellx
-Version: 10.0.0
-Architecture: iphoneos-arm64e
+Version: 10.1.0
+Architecture: iphoneos-arm
 Maintainer: iosdump
-Installed-Size: 16160
+Installed-Size: 19496
 Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
 Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
-Filename: ./debs/com.iosdump.shellx_10.0.0_iphoneos-arm64e.deb
-Size: 3779740
-MD5sum: fc6af96376eab2a514179c1596ae3c2a
-SHA1: c23790adbc8d0dd2729c3a26723dae8848815bc7
-SHA256: a3c4662c0d9c268467ecf55a801bb67bbad45c614eb1077390728798390a645b
+Filename: ./debs/com.iosdump.shellx_10.1.0_iphoneos-arm.deb
+Size: 4284738
+MD5sum: 5f8c130630962ab57c343eafdb2890a0
+SHA1: c1651f65a1e7cefacb33bd88304ef27bc23045e2
+SHA256: 7b0f32294fb4ad94106864d5acdfe17c9bf9f8365c7f6aa3e256fe5327595251
 Section: Tweaks
 Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
 Author: iosdump
@@ -3546,17 +3563,17 @@ Author: iosdump
 Name: SHELLX
 
 Package: com.iosdump.shellx
-Version: 10.1.0
+Version: 10.2.0
 Architecture: iphoneos-arm
 Maintainer: iosdump
-Installed-Size: 19496
+Installed-Size: 19948
 Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
 Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
-Filename: ./debs/com.iosdump.shellx_10.1.0_iphoneos-arm.deb
-Size: 4284738
-MD5sum: 5f8c130630962ab57c343eafdb2890a0
-SHA1: c1651f65a1e7cefacb33bd88304ef27bc23045e2
-SHA256: 7b0f32294fb4ad94106864d5acdfe17c9bf9f8365c7f6aa3e256fe5327595251
+Filename: ./debs/com.iosdump.shellx_10.2.0_iphoneos-arm.deb
+Size: 4391716
+MD5sum: dddaafa3a75234df969ccfebfaf3511e
+SHA1: 33236ed7b8fd54a425ea2fa9fdf14478fa3e5c4f
+SHA256: fd7dd0b94617b83e6de58465bc88343800081bae1da7d0ac6f660427f65718ba
 Section: Tweaks
 Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
 Author: iosdump
@@ -3591,23 +3608,6 @@ Size: 4391588
 MD5sum: cabb83f827fb9e8c1b595c5f078c78df
 SHA1: 1092ec5c29cdf7fb94912272cf4f8ded97df6901
 SHA256: 8228e6d26143f1c03d7d94d4ebcf03cb100c8abafb6a41c294888eb62ed13078
-Section: Tweaks
-Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
-Author: iosdump
-Name: SHELLX
-
-Package: com.iosdump.shellx
-Version: 10.2.0
-Architecture: iphoneos-arm
-Maintainer: iosdump
-Installed-Size: 19948
-Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
-Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
-Filename: ./debs/com.iosdump.shellx_10.2.0_iphoneos-arm.deb
-Size: 4391716
-MD5sum: dddaafa3a75234df969ccfebfaf3511e
-SHA1: 33236ed7b8fd54a425ea2fa9fdf14478fa3e5c4f
-SHA256: fd7dd0b94617b83e6de58465bc88343800081bae1da7d0ac6f660427f65718ba
 Section: Tweaks
 Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
 Author: iosdump
@@ -3666,23 +3666,6 @@ Name: SHELLX
 
 Package: com.iosdump.shellx
 Version: 11.1
-Architecture: iphoneos-arm64e
-Maintainer: iosdump
-Installed-Size: 12292
-Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
-Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
-Filename: ./debs/com.iosdump.shellx_11.1_iphoneos-arm64e.deb
-Size: 2714576
-MD5sum: 1b557febbf69156c219d19835eea890a
-SHA1: 1fa6bb15c7dc616cb80cfb154174c581d29ed0a0
-SHA256: 52d54e17b99de0dc42d67e99c11116b5ef9895687e32af723fdc36fbdb58e7ba
-Section: Tweaks
-Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
-Author: iosdump
-Name: SHELLX
-
-Package: com.iosdump.shellx
-Version: 11.1
 Architecture: iphoneos-arm
 Maintainer: iosdump
 Installed-Size: 12324
@@ -3710,6 +3693,23 @@ Size: 2715674
 MD5sum: f43f0714084ff87e3072aa9ad3889f27
 SHA1: 3f47c42e4c966ad3968ab2e3e3aab69f0ed99edb
 SHA256: fb98e22f33055193314d359c7663ec66d03f6e17950c0a881f620af65e79149c
+Section: Tweaks
+Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
+Author: iosdump
+Name: SHELLX
+
+Package: com.iosdump.shellx
+Version: 11.1
+Architecture: iphoneos-arm64e
+Maintainer: iosdump
+Installed-Size: 12292
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
+Filename: ./debs/com.iosdump.shellx_11.1_iphoneos-arm64e.deb
+Size: 2714576
+MD5sum: 1b557febbf69156c219d19835eea890a
+SHA1: 1fa6bb15c7dc616cb80cfb154174c581d29ed0a0
+SHA256: 52d54e17b99de0dc42d67e99c11116b5ef9895687e32af723fdc36fbdb58e7ba
 Section: Tweaks
 Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
 Author: iosdump
@@ -3768,23 +3768,6 @@ Name: SHELLX
 
 Package: com.iosdump.shellx
 Version: 11.3
-Architecture: iphoneos-arm64e
-Maintainer: iosdump
-Installed-Size: 11452
-Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
-Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33, com.crctdd.sbtrim
-Filename: ./debs/com.iosdump.shellx_11.3_iphoneos-arm64e.deb
-Size: 2601634
-MD5sum: 875d7936255d0996660a65e605aa1d06
-SHA1: 995a1741bdeba8f0177736626107c88e10e64085
-SHA256: 16cd095a77a219a2cdd122048e644f2d9c6bb8a7a99e16939a8fd19b858feb75
-Section: Tweaks
-Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
-Author: iosdump
-Name: SHELLX
-
-Package: com.iosdump.shellx
-Version: 11.3
 Architecture: iphoneos-arm64
 Maintainer: iosdump
 Installed-Size: 11532
@@ -3818,18 +3801,19 @@ Author: iosdump
 Name: SHELLX
 
 Package: com.iosdump.shellx
-Version: 2.0.1
+Version: 11.3
 Architecture: iphoneos-arm64e
 Maintainer: iosdump
-Installed-Size: 2328
-Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.shellx_2.0.1_iphoneos-arm64e.deb
-Size: 777320
-MD5sum: 1af881ede9bad5ed7575e62bbbf69dee
-SHA1: f2e54beb179f6ffd0a26011bd8cdc6623c82a038
-SHA256: 4b04020b87890bf22b80d38c3bf0c72be83b851a798f33cb75082255f1cc5391
+Installed-Size: 11452
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33, com.crctdd.sbtrim
+Filename: ./debs/com.iosdump.shellx_11.3_iphoneos-arm64e.deb
+Size: 2601634
+MD5sum: 875d7936255d0996660a65e605aa1d06
+SHA1: 995a1741bdeba8f0177736626107c88e10e64085
+SHA256: 16cd095a77a219a2cdd122048e644f2d9c6bb8a7a99e16939a8fd19b858feb75
 Section: Tweaks
-Description: 支持录屏/截图套壳，水印以及区域截图、长截图等，兼容iOS14-17所有越狱
+Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
 Author: iosdump
 Name: SHELLX
 
@@ -3844,6 +3828,22 @@ Size: 780354
 MD5sum: 79376f1444601ce68959b7135d74bb94
 SHA1: 31b8ac3f5354fccf9c1391169cdebc2b4074c87a
 SHA256: 442caf0fd0143fe685d6fb2612ae94672afb6d95cfe8cc66fce50bf0dedbf94b
+Section: Tweaks
+Description: 支持录屏/截图套壳，水印以及区域截图、长截图等，兼容iOS14-17所有越狱
+Author: iosdump
+Name: SHELLX
+
+Package: com.iosdump.shellx
+Version: 2.0.1
+Architecture: iphoneos-arm64e
+Maintainer: iosdump
+Installed-Size: 2328
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.iosdump.shellx_2.0.1_iphoneos-arm64e.deb
+Size: 777320
+MD5sum: 1af881ede9bad5ed7575e62bbbf69dee
+SHA1: f2e54beb179f6ffd0a26011bd8cdc6623c82a038
+SHA256: 4b04020b87890bf22b80d38c3bf0c72be83b851a798f33cb75082255f1cc5391
 Section: Tweaks
 Description: 支持录屏/截图套壳，水印以及区域截图、长截图等，兼容iOS14-17所有越狱
 Author: iosdump
@@ -3867,15 +3867,15 @@ Name: SHELLX
 
 Package: com.iosdump.shellx
 Version: 2.0.10
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64e
 Maintainer: iosdump
-Installed-Size: 2592
+Installed-Size: 2560
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.shellx_2.0.10_iphoneos-arm.deb
-Size: 830756
-MD5sum: d4718c681ffaf2ae48c94f271a967eb8
-SHA1: 2aedbe89f4311ef5a25e08f7f4c7a43cbebd34aa
-SHA256: 1c35fc00d4cc2a269596de43d6b4d9fe6f8828b2af3ae2b2d025ae2fe846be2a
+Filename: ./debs/com.iosdump.shellx_2.0.10_iphoneos-arm64e.deb
+Size: 828730
+MD5sum: 7a3d89454fbabf5f2567485d413afb73
+SHA1: 92bea1281a62fe85a4530027d953abf218ce58dd
+SHA256: 47169c185c036eda01cde9624cb1123afd38085e15ed8077033cec9b64155936
 Section: Tweaks
 Description: 支持录屏/截图套壳，水印以及区域截图、长截图等，兼容iOS14-17所有越狱
 Author: iosdump
@@ -3899,15 +3899,15 @@ Name: SHELLX
 
 Package: com.iosdump.shellx
 Version: 2.0.10
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm
 Maintainer: iosdump
-Installed-Size: 2560
+Installed-Size: 2592
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.shellx_2.0.10_iphoneos-arm64e.deb
-Size: 828730
-MD5sum: 7a3d89454fbabf5f2567485d413afb73
-SHA1: 92bea1281a62fe85a4530027d953abf218ce58dd
-SHA256: 47169c185c036eda01cde9624cb1123afd38085e15ed8077033cec9b64155936
+Filename: ./debs/com.iosdump.shellx_2.0.10_iphoneos-arm.deb
+Size: 830756
+MD5sum: d4718c681ffaf2ae48c94f271a967eb8
+SHA1: 2aedbe89f4311ef5a25e08f7f4c7a43cbebd34aa
+SHA256: 1c35fc00d4cc2a269596de43d6b4d9fe6f8828b2af3ae2b2d025ae2fe846be2a
 Section: Tweaks
 Description: 支持录屏/截图套壳，水印以及区域截图、长截图等，兼容iOS14-17所有越狱
 Author: iosdump
@@ -3963,16 +3963,16 @@ Name: SHELLX
 
 Package: com.iosdump.shellx
 Version: 2.1.1
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm
 Maintainer: iosdump
 Installed-Size: 2788
 Depends: mobilesubstrate, preferenceloader
 Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
-Filename: ./debs/com.iosdump.shellx_2.1.1_iphoneos-arm64e.deb
-Size: 885052
-MD5sum: ecc3bcc0a60b3e5eccb69efcada0376a
-SHA1: 2147884f62e519525703d15ff30e8bcdfadfe2dc
-SHA256: 19205c5f99a34d053ff86ae0c471b6eff451168d646c102f716f9750ffdf8dcc
+Filename: ./debs/com.iosdump.shellx_2.1.1_iphoneos-arm.deb
+Size: 888092
+MD5sum: cccbcaf0d89ad16b9e240d9ba40c1e4e
+SHA1: 1ad00229c9eca70c8fd14cacd34bb34a0ea17bf7
+SHA256: 6aafa91e6bb8d95cb51f85003cc77fcdc2cf3524050cc871c6091be39d929a68
 Section: Tweaks
 Description: 支持录屏/截图套壳，水印以及区域截图、长截图等，兼容iOS14-17所有越狱
 Author: iosdump
@@ -3997,16 +3997,33 @@ Name: SHELLX
 
 Package: com.iosdump.shellx
 Version: 2.1.1
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64e
 Maintainer: iosdump
 Installed-Size: 2788
 Depends: mobilesubstrate, preferenceloader
 Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
-Filename: ./debs/com.iosdump.shellx_2.1.1_iphoneos-arm.deb
-Size: 888092
-MD5sum: cccbcaf0d89ad16b9e240d9ba40c1e4e
-SHA1: 1ad00229c9eca70c8fd14cacd34bb34a0ea17bf7
-SHA256: 6aafa91e6bb8d95cb51f85003cc77fcdc2cf3524050cc871c6091be39d929a68
+Filename: ./debs/com.iosdump.shellx_2.1.1_iphoneos-arm64e.deb
+Size: 885052
+MD5sum: ecc3bcc0a60b3e5eccb69efcada0376a
+SHA1: 2147884f62e519525703d15ff30e8bcdfadfe2dc
+SHA256: 19205c5f99a34d053ff86ae0c471b6eff451168d646c102f716f9750ffdf8dcc
+Section: Tweaks
+Description: 支持录屏/截图套壳，水印以及区域截图、长截图等，兼容iOS14-17所有越狱
+Author: iosdump
+Name: SHELLX
+
+Package: com.iosdump.shellx
+Version: 2.2.1
+Architecture: iphoneos-arm64e
+Maintainer: iosdump
+Installed-Size: 4180
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
+Filename: ./debs/com.iosdump.shellx_2.2.1_iphoneos-arm64e.deb
+Size: 988404
+MD5sum: 1680027510ff039fb47f025dd8635856
+SHA1: fc7c7be15722fa0e17d734652e450384ce72f868
+SHA256: 65b02306ded9d80a97b508ad95a7c2bc787aed5de281790165521349eb8a0f04
 Section: Tweaks
 Description: 支持录屏/截图套壳，水印以及区域截图、长截图等，兼容iOS14-17所有越狱
 Author: iosdump
@@ -4047,17 +4064,17 @@ Author: iosdump
 Name: SHELLX
 
 Package: com.iosdump.shellx
-Version: 2.2.1
+Version: 2.3.1
 Architecture: iphoneos-arm64e
 Maintainer: iosdump
-Installed-Size: 4180
+Installed-Size: 6476
 Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
 Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
-Filename: ./debs/com.iosdump.shellx_2.2.1_iphoneos-arm64e.deb
-Size: 988404
-MD5sum: 1680027510ff039fb47f025dd8635856
-SHA1: fc7c7be15722fa0e17d734652e450384ce72f868
-SHA256: 65b02306ded9d80a97b508ad95a7c2bc787aed5de281790165521349eb8a0f04
+Filename: ./debs/com.iosdump.shellx_2.3.1_iphoneos-arm64e.deb
+Size: 2839618
+MD5sum: 1f820190020eb6e156ab9f711996abb5
+SHA1: 22df9c02032afb9ffe957e2ed1f253091f734df8
+SHA256: 46ee99395ba18a10daa21dd40a99ed612038b7fe813b4352ebfc34c73a044c14
 Section: Tweaks
 Description: 支持录屏/截图套壳，水印以及区域截图、长截图等，兼容iOS14-17所有越狱
 Author: iosdump
@@ -4098,17 +4115,17 @@ Author: iosdump
 Name: SHELLX
 
 Package: com.iosdump.shellx
-Version: 2.3.1
-Architecture: iphoneos-arm64e
+Version: 2.4.1
+Architecture: iphoneos-arm
 Maintainer: iosdump
-Installed-Size: 6476
+Installed-Size: 6592
 Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
 Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
-Filename: ./debs/com.iosdump.shellx_2.3.1_iphoneos-arm64e.deb
-Size: 2839618
-MD5sum: 1f820190020eb6e156ab9f711996abb5
-SHA1: 22df9c02032afb9ffe957e2ed1f253091f734df8
-SHA256: 46ee99395ba18a10daa21dd40a99ed612038b7fe813b4352ebfc34c73a044c14
+Filename: ./debs/com.iosdump.shellx_2.4.1_iphoneos-arm.deb
+Size: 2862580
+MD5sum: 01d2d3d9a45f015083d97a2a082a9b8a
+SHA1: 64d4840b40516448573b4f65bf9548c4b30b46de
+SHA256: c5b5ab9625e102c8ee029cfeacdfa8d4676e9103d0ec34ad387b37c244114f8f
 Section: Tweaks
 Description: 支持录屏/截图套壳，水印以及区域截图、长截图等，兼容iOS14-17所有越狱
 Author: iosdump
@@ -4149,40 +4166,6 @@ Author: iosdump
 Name: SHELLX
 
 Package: com.iosdump.shellx
-Version: 2.4.1
-Architecture: iphoneos-arm
-Maintainer: iosdump
-Installed-Size: 6592
-Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
-Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
-Filename: ./debs/com.iosdump.shellx_2.4.1_iphoneos-arm.deb
-Size: 2862580
-MD5sum: 01d2d3d9a45f015083d97a2a082a9b8a
-SHA1: 64d4840b40516448573b4f65bf9548c4b30b46de
-SHA256: c5b5ab9625e102c8ee029cfeacdfa8d4676e9103d0ec34ad387b37c244114f8f
-Section: Tweaks
-Description: 支持录屏/截图套壳，水印以及区域截图、长截图等，兼容iOS14-17所有越狱
-Author: iosdump
-Name: SHELLX
-
-Package: com.iosdump.shellx
-Version: 2.4.6
-Architecture: iphoneos-arm64
-Maintainer: iosdump
-Installed-Size: 6652
-Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
-Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
-Filename: ./debs/com.iosdump.shellx_2.4.6_iphoneos-arm64.deb
-Size: 2885438
-MD5sum: f451bc24b1c7a4c6d73b6281cd3ffd06
-SHA1: 9fbda3ab6d9f90ced370ba7ae68aebbfbc93a337
-SHA256: 0697b2fd6b6b45b13ff64da71d2b7c448a3758a1371e2d57c6b46b5322a3201e
-Section: Tweaks
-Description: 支持录屏/截图套壳，水印以及区域截图、长截图等，兼容iOS14-17所有越狱
-Author: iosdump
-Name: SHELLX
-
-Package: com.iosdump.shellx
 Version: 2.4.6
 Architecture: iphoneos-arm64e
 Maintainer: iosdump
@@ -4217,17 +4200,17 @@ Author: iosdump
 Name: SHELLX
 
 Package: com.iosdump.shellx
-Version: 2.5.1
-Architecture: iphoneos-arm64e
+Version: 2.4.6
+Architecture: iphoneos-arm64
 Maintainer: iosdump
-Installed-Size: 6920
+Installed-Size: 6652
 Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
 Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
-Filename: ./debs/com.iosdump.shellx_2.5.1_iphoneos-arm64e.deb
-Size: 3092682
-MD5sum: 210767bb151af63b7acbe249fcb956d1
-SHA1: b7af3085dbc37ffb7da2b3706b42c36cdc46ed89
-SHA256: df913635eb390a3f3734714771ec03bb81f7691602f5203c7eca77c41666fe13
+Filename: ./debs/com.iosdump.shellx_2.4.6_iphoneos-arm64.deb
+Size: 2885438
+MD5sum: f451bc24b1c7a4c6d73b6281cd3ffd06
+SHA1: 9fbda3ab6d9f90ced370ba7ae68aebbfbc93a337
+SHA256: 0697b2fd6b6b45b13ff64da71d2b7c448a3758a1371e2d57c6b46b5322a3201e
 Section: Tweaks
 Description: 支持录屏/截图套壳，水印以及区域截图、长截图等，兼容iOS14-17所有越狱
 Author: iosdump
@@ -4245,6 +4228,23 @@ Size: 3097560
 MD5sum: 28d3822bc50edd361ce41832f6ac5266
 SHA1: 1a20ea3d836d27cd165d3bf3810ff843639939cf
 SHA256: 8e251b32c5d6f9bde1b69bb9670c61a75b74fe6ebc505052cdc4a97870a67ec1
+Section: Tweaks
+Description: 支持录屏/截图套壳，水印以及区域截图、长截图等，兼容iOS14-17所有越狱
+Author: iosdump
+Name: SHELLX
+
+Package: com.iosdump.shellx
+Version: 2.5.1
+Architecture: iphoneos-arm64e
+Maintainer: iosdump
+Installed-Size: 6920
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
+Filename: ./debs/com.iosdump.shellx_2.5.1_iphoneos-arm64e.deb
+Size: 3092682
+MD5sum: 210767bb151af63b7acbe249fcb956d1
+SHA1: b7af3085dbc37ffb7da2b3706b42c36cdc46ed89
+SHA256: df913635eb390a3f3734714771ec03bb81f7691602f5203c7eca77c41666fe13
 Section: Tweaks
 Description: 支持录屏/截图套壳，水印以及区域截图、长截图等，兼容iOS14-17所有越狱
 Author: iosdump
@@ -4320,23 +4320,6 @@ Name: SHELLX
 
 Package: com.iosdump.shellx
 Version: 2.6.4
-Architecture: iphoneos-arm
-Maintainer: iosdump
-Installed-Size: 7944
-Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
-Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
-Filename: ./debs/com.iosdump.shellx_2.6.4_iphoneos-arm.deb
-Size: 3351522
-MD5sum: d8433db9278da34e307502f563668029
-SHA1: e9751c74f533111fb8064122c5146c42e1711b28
-SHA256: 8572081780ee7f3d0a93d947b112b977f45b44fa71ac6198e877402ce182b514
-Section: Tweaks
-Description: 支持录屏/截图套壳，水印以及区域截图、长截图等，兼容iOS14-17所有越狱
-Author: iosdump
-Name: SHELLX
-
-Package: com.iosdump.shellx
-Version: 2.6.4
 Architecture: iphoneos-arm64
 Maintainer: iosdump
 Installed-Size: 7944
@@ -4370,17 +4353,34 @@ Author: iosdump
 Name: SHELLX
 
 Package: com.iosdump.shellx
-Version: 2.7.0
+Version: 2.6.4
 Architecture: iphoneos-arm
+Maintainer: iosdump
+Installed-Size: 7944
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
+Filename: ./debs/com.iosdump.shellx_2.6.4_iphoneos-arm.deb
+Size: 3351522
+MD5sum: d8433db9278da34e307502f563668029
+SHA1: e9751c74f533111fb8064122c5146c42e1711b28
+SHA256: 8572081780ee7f3d0a93d947b112b977f45b44fa71ac6198e877402ce182b514
+Section: Tweaks
+Description: 支持录屏/截图套壳，水印以及区域截图、长截图等，兼容iOS14-17所有越狱
+Author: iosdump
+Name: SHELLX
+
+Package: com.iosdump.shellx
+Version: 2.7.0
+Architecture: iphoneos-arm64
 Maintainer: iosdump
 Installed-Size: 8040
 Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
 Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
-Filename: ./debs/com.iosdump.shellx_2.7.0_iphoneos-arm.deb
-Size: 3387338
-MD5sum: e8d34b28e48e78be9540e8f5d74957ce
-SHA1: 31f6ae7d1fddd71b5f44c18ee462bc1c72630783
-SHA256: 7bbded565b269bdde4d1f561142beddcfdb3fe6101438c849619d71eb484e514
+Filename: ./debs/com.iosdump.shellx_2.7.0_iphoneos-arm64.deb
+Size: 3384294
+MD5sum: 7310dd3ae2b9db0f9617d3f37567e8dc
+SHA1: eacf5b736b56983e271b0196e883d50411341c93
+SHA256: ce9fac3b30e5ab324402235a318ef05e628499e795ff7d0ee5c6ac9261faa6ce
 Section: Tweaks
 Description: 支持录屏/截图套壳，水印以及区域截图、长截图等，兼容iOS14-17所有越狱
 Author: iosdump
@@ -4405,16 +4405,16 @@ Name: SHELLX
 
 Package: com.iosdump.shellx
 Version: 2.7.0
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm
 Maintainer: iosdump
 Installed-Size: 8040
 Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
 Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
-Filename: ./debs/com.iosdump.shellx_2.7.0_iphoneos-arm64.deb
-Size: 3384294
-MD5sum: 7310dd3ae2b9db0f9617d3f37567e8dc
-SHA1: eacf5b736b56983e271b0196e883d50411341c93
-SHA256: ce9fac3b30e5ab324402235a318ef05e628499e795ff7d0ee5c6ac9261faa6ce
+Filename: ./debs/com.iosdump.shellx_2.7.0_iphoneos-arm.deb
+Size: 3387338
+MD5sum: e8d34b28e48e78be9540e8f5d74957ce
+SHA1: 31f6ae7d1fddd71b5f44c18ee462bc1c72630783
+SHA256: 7bbded565b269bdde4d1f561142beddcfdb3fe6101438c849619d71eb484e514
 Section: Tweaks
 Description: 支持录屏/截图套壳，水印以及区域截图、长截图等，兼容iOS14-17所有越狱
 Author: iosdump
@@ -4439,23 +4439,6 @@ Name: SHELLX
 
 Package: com.iosdump.shellx
 Version: 2.8.0
-Architecture: iphoneos-arm
-Maintainer: iosdump
-Installed-Size: 7628
-Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
-Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
-Filename: ./debs/com.iosdump.shellx_2.8.0_iphoneos-arm.deb
-Size: 2971918
-MD5sum: 9b4c6d74c2c26f2d1fb15ab58ef0c6fe
-SHA1: 64d2ec4c76dfa1ada5f1bbd980ef3f8f982ef17c
-SHA256: e73aaccdb2700e3492a13d2c24b759fc0a0df9d5837a140e256f79f07009ce63
-Section: Tweaks
-Description: 支持录屏/截图套壳，水印以及区域截图、长截图等，兼容iOS14-17所有越狱
-Author: iosdump
-Name: SHELLX
-
-Package: com.iosdump.shellx
-Version: 2.8.0
 Architecture: iphoneos-arm64
 Maintainer: iosdump
 Installed-Size: 7628
@@ -4472,17 +4455,17 @@ Author: iosdump
 Name: SHELLX
 
 Package: com.iosdump.shellx
-Version: 2.9.0
-Architecture: iphoneos-arm64e
+Version: 2.8.0
+Architecture: iphoneos-arm
 Maintainer: iosdump
-Installed-Size: 10984
+Installed-Size: 7628
 Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
 Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
-Filename: ./debs/com.iosdump.shellx_2.9.0_iphoneos-arm64e.deb
-Size: 3691676
-MD5sum: 8aad54bf534670ccde67e238565d566e
-SHA1: 79f85fad9c4e0e471ba2304637b64f3bc8436b52
-SHA256: 6ee858fe77a6777ed5660e65f935c99445a1139a1f74e0c821b935cae7d26cfc
+Filename: ./debs/com.iosdump.shellx_2.8.0_iphoneos-arm.deb
+Size: 2971918
+MD5sum: 9b4c6d74c2c26f2d1fb15ab58ef0c6fe
+SHA1: 64d2ec4c76dfa1ada5f1bbd980ef3f8f982ef17c
+SHA256: e73aaccdb2700e3492a13d2c24b759fc0a0df9d5837a140e256f79f07009ce63
 Section: Tweaks
 Description: 支持录屏/截图套壳，水印以及区域截图、长截图等，兼容iOS14-17所有越狱
 Author: iosdump
@@ -4523,17 +4506,34 @@ Author: iosdump
 Name: SHELLX
 
 Package: com.iosdump.shellx
+Version: 2.9.0
+Architecture: iphoneos-arm64e
+Maintainer: iosdump
+Installed-Size: 10984
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
+Filename: ./debs/com.iosdump.shellx_2.9.0_iphoneos-arm64e.deb
+Size: 3691676
+MD5sum: 8aad54bf534670ccde67e238565d566e
+SHA1: 79f85fad9c4e0e471ba2304637b64f3bc8436b52
+SHA256: 6ee858fe77a6777ed5660e65f935c99445a1139a1f74e0c821b935cae7d26cfc
+Section: Tweaks
+Description: 支持录屏/截图套壳，水印以及区域截图、长截图等，兼容iOS14-17所有越狱
+Author: iosdump
+Name: SHELLX
+
+Package: com.iosdump.shellx
 Version: 3.0.1
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm
 Maintainer: iosdump
 Installed-Size: 13476
 Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
 Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
-Filename: ./debs/com.iosdump.shellx_3.0.1_iphoneos-arm64.deb
-Size: 2957148
-MD5sum: 5c57e14136a3738a11627cd2d2107981
-SHA1: c3074badb4f709863394186c3ce05b346a3f18a7
-SHA256: e0176ed13a72d71d56f61f187d0e62a7dd4bfe16b92df33d39846ea255f4b6bd
+Filename: ./debs/com.iosdump.shellx_3.0.1_iphoneos-arm.deb
+Size: 2956604
+MD5sum: 5de516cec8d9fb1b22907fd6d9b8591d
+SHA1: 2564b36f25278f4f887d88dab4987e7264ff588a
+SHA256: aac99bed6440a9ab0bb4d1bae562bf31706761ac2e91e3676c8c035ad63e368b
 Section: Tweaks
 Description: 支持录屏/截图套壳，水印以及区域截图、长截图等，兼容iOS14-17所有越狱
 Author: iosdump
@@ -4558,16 +4558,16 @@ Name: SHELLX
 
 Package: com.iosdump.shellx
 Version: 3.0.1
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64
 Maintainer: iosdump
 Installed-Size: 13476
 Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
 Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
-Filename: ./debs/com.iosdump.shellx_3.0.1_iphoneos-arm.deb
-Size: 2956604
-MD5sum: 5de516cec8d9fb1b22907fd6d9b8591d
-SHA1: 2564b36f25278f4f887d88dab4987e7264ff588a
-SHA256: aac99bed6440a9ab0bb4d1bae562bf31706761ac2e91e3676c8c035ad63e368b
+Filename: ./debs/com.iosdump.shellx_3.0.1_iphoneos-arm64.deb
+Size: 2957148
+MD5sum: 5c57e14136a3738a11627cd2d2107981
+SHA1: c3074badb4f709863394186c3ce05b346a3f18a7
+SHA256: e0176ed13a72d71d56f61f187d0e62a7dd4bfe16b92df33d39846ea255f4b6bd
 Section: Tweaks
 Description: 支持录屏/截图套壳，水印以及区域截图、长截图等，兼容iOS14-17所有越狱
 Author: iosdump
@@ -4677,16 +4677,16 @@ Name: SHELLX
 
 Package: com.iosdump.shellx
 Version: 3.2.1
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64e
 Maintainer: iosdump
 Installed-Size: 14436
 Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
 Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
-Filename: ./debs/com.iosdump.shellx_3.2.1_iphoneos-arm.deb
-Size: 3199412
-MD5sum: a6a7c1382dac0f04e8ad9bffdc47178c
-SHA1: decf48603a5e4ae3d8e609b6aca29fca71ef09de
-SHA256: 6758167cae13c468e0aab316af8c812a8d8b1c6249f71b64aa1e23a865b2e33c
+Filename: ./debs/com.iosdump.shellx_3.2.1_iphoneos-arm64e.deb
+Size: 3201856
+MD5sum: 388040e0e2703bb4aec37bc24d217c57
+SHA1: 2d1a9f37681d5b748f0ab27e40180f3207ca7cc7
+SHA256: 436c1548e82ad581cdbac0fc54749f46c95ae110286ae11956a37b614583414e
 Section: Tweaks
 Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
 Author: iosdump
@@ -4711,16 +4711,33 @@ Name: SHELLX
 
 Package: com.iosdump.shellx
 Version: 3.2.1
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm
 Maintainer: iosdump
 Installed-Size: 14436
 Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
 Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
-Filename: ./debs/com.iosdump.shellx_3.2.1_iphoneos-arm64e.deb
-Size: 3201856
-MD5sum: 388040e0e2703bb4aec37bc24d217c57
-SHA1: 2d1a9f37681d5b748f0ab27e40180f3207ca7cc7
-SHA256: 436c1548e82ad581cdbac0fc54749f46c95ae110286ae11956a37b614583414e
+Filename: ./debs/com.iosdump.shellx_3.2.1_iphoneos-arm.deb
+Size: 3199412
+MD5sum: a6a7c1382dac0f04e8ad9bffdc47178c
+SHA1: decf48603a5e4ae3d8e609b6aca29fca71ef09de
+SHA256: 6758167cae13c468e0aab316af8c812a8d8b1c6249f71b64aa1e23a865b2e33c
+Section: Tweaks
+Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
+Author: iosdump
+Name: SHELLX
+
+Package: com.iosdump.shellx
+Version: 6.0.0
+Architecture: iphoneos-arm
+Maintainer: iosdump
+Installed-Size: 14628
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
+Filename: ./debs/com.iosdump.shellx_6.0.0_iphoneos-arm.deb
+Size: 3251464
+MD5sum: 051c936a6937c3d07214ca02a1bf9abe
+SHA1: 314c21ffa5dadfcd2d6face1e25e06b43535e080
+SHA256: 0eb12ef8cbe1e94c9cd228fc120f68a341d0217ed21b44e474ae298e00b9c391
 Section: Tweaks
 Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
 Author: iosdump
@@ -4755,23 +4772,6 @@ Size: 3248944
 MD5sum: d6b663cdc02b628fe374945efca6cfe6
 SHA1: bd8052be58ecffc3839cd10b6413f0d4679d2d61
 SHA256: b9433b737ebea02ce855032346a98bf65cd229c985e07c6963e9a2fbe7ad5069
-Section: Tweaks
-Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
-Author: iosdump
-Name: SHELLX
-
-Package: com.iosdump.shellx
-Version: 6.0.0
-Architecture: iphoneos-arm
-Maintainer: iosdump
-Installed-Size: 14628
-Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
-Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
-Filename: ./debs/com.iosdump.shellx_6.0.0_iphoneos-arm.deb
-Size: 3251464
-MD5sum: 051c936a6937c3d07214ca02a1bf9abe
-SHA1: 314c21ffa5dadfcd2d6face1e25e06b43535e080
-SHA256: 0eb12ef8cbe1e94c9cd228fc120f68a341d0217ed21b44e474ae298e00b9c391
 Section: Tweaks
 Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
 Author: iosdump
@@ -4843,22 +4843,6 @@ Name: TrollCM
 
 Package: com.iosdump.trollcmtweak
 Version: 1.1.5
-Architecture: iphoneos-arm64
-Maintainer: iosdump
-Installed-Size: 444
-Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.trollcmtweak_1.1.5_iphoneos-arm64.deb
-Size: 55956
-MD5sum: ecf5ff8e139c0fa97cb72c781a60e870
-SHA1: 5bd9b879ac3a509fe98a5003c033a755a5fc82d7
-SHA256: ee77d1f37f877f8ccf5ea4751a82f66d6d7953f11fe1415cbc489cba7714634c
-Section: Tweaks
-Description: 显示屏幕触摸轨迹，支持iOS14-17所有越狱
-Author: iosdump
-Name: TrollCM
-
-Package: com.iosdump.trollcmtweak
-Version: 1.1.5
 Architecture: iphoneos-arm64e
 Maintainer: iosdump
 Installed-Size: 444
@@ -4874,16 +4858,16 @@ Author: iosdump
 Name: TrollCM
 
 Package: com.iosdump.trollcmtweak
-Version: 1.1.6
-Architecture: iphoneos-arm64e
+Version: 1.1.5
+Architecture: iphoneos-arm64
 Maintainer: iosdump
 Installed-Size: 444
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.trollcmtweak_1.1.6_iphoneos-arm64e.deb
-Size: 55908
-MD5sum: 4c073b3c961e3ade5d1fa4ddc8191925
-SHA1: dab4414b1508b622443e8aac49bbb384be99360e
-SHA256: 9b15aed3c7b93bb413c02229f00a2d4021652e5117312a461948eda173078da2
+Filename: ./debs/com.iosdump.trollcmtweak_1.1.5_iphoneos-arm64.deb
+Size: 55956
+MD5sum: ecf5ff8e139c0fa97cb72c781a60e870
+SHA1: 5bd9b879ac3a509fe98a5003c033a755a5fc82d7
+SHA256: ee77d1f37f877f8ccf5ea4751a82f66d6d7953f11fe1415cbc489cba7714634c
 Section: Tweaks
 Description: 显示屏幕触摸轨迹，支持iOS14-17所有越狱
 Author: iosdump
@@ -4900,6 +4884,22 @@ Size: 56610
 MD5sum: 8bec94029b48dd2bdfb0c8ceb97ce066
 SHA1: 10dcd5c038081b6676bc70309d995b6ff7776a64
 SHA256: b01ba3d81dca8f85d276af18aca4fb655fda03d30422635dae1c4bd8ef29b7f3
+Section: Tweaks
+Description: 显示屏幕触摸轨迹，支持iOS14-17所有越狱
+Author: iosdump
+Name: TrollCM
+
+Package: com.iosdump.trollcmtweak
+Version: 1.1.6
+Architecture: iphoneos-arm64e
+Maintainer: iosdump
+Installed-Size: 444
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.iosdump.trollcmtweak_1.1.6_iphoneos-arm64e.deb
+Size: 55908
+MD5sum: 4c073b3c961e3ade5d1fa4ddc8191925
+SHA1: dab4414b1508b622443e8aac49bbb384be99360e
+SHA256: 9b15aed3c7b93bb413c02229f00a2d4021652e5117312a461948eda173078da2
 Section: Tweaks
 Description: 显示屏幕触摸轨迹，支持iOS14-17所有越狱
 Author: iosdump
@@ -4939,22 +4939,6 @@ Name: TrollCM
 
 Package: com.iosdump.trollcmtweak
 Version: 1.1.7
-Architecture: iphoneos-arm
-Maintainer: iosdump
-Installed-Size: 476
-Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.trollcmtweak_1.1.7_iphoneos-arm.deb
-Size: 56712
-MD5sum: 0ef99286c814434ed675542021c45d69
-SHA1: 854ff4bc813f1e4c3604cfe32b50f4a51eae41c3
-SHA256: b698e18f5469a614e48b3bb811891f4e749a7724987d0074645ff8afbd0e60b8
-Section: Tweaks
-Description: 显示屏幕触摸轨迹，支持iOS14-17所有越狱
-Author: iosdump
-Name: TrollCM
-
-Package: com.iosdump.trollcmtweak
-Version: 1.1.7
 Architecture: iphoneos-arm64
 Maintainer: iosdump
 Installed-Size: 476
@@ -4970,16 +4954,16 @@ Author: iosdump
 Name: TrollCM
 
 Package: com.iosdump.trollcmtweak
-Version: 1.1.8
-Architecture: iphoneos-arm64e
+Version: 1.1.7
+Architecture: iphoneos-arm
 Maintainer: iosdump
 Installed-Size: 476
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.trollcmtweak_1.1.8_iphoneos-arm64e.deb
-Size: 56602
-MD5sum: 9f68cfad57f38150cc80bb59aa77a761
-SHA1: 9ad6d2812031ff005eba167e66c8e913f8de86b7
-SHA256: 444dbfca89caed3817fae04a36fb1c4dbec5bafa5753218e61d37dc161aea063
+Filename: ./debs/com.iosdump.trollcmtweak_1.1.7_iphoneos-arm.deb
+Size: 56712
+MD5sum: 0ef99286c814434ed675542021c45d69
+SHA1: 854ff4bc813f1e4c3604cfe32b50f4a51eae41c3
+SHA256: b698e18f5469a614e48b3bb811891f4e749a7724987d0074645ff8afbd0e60b8
 Section: Tweaks
 Description: 显示屏幕触摸轨迹，支持iOS14-17所有越狱
 Author: iosdump
@@ -5017,6 +5001,76 @@ Description: 显示屏幕触摸轨迹，支持iOS14-17所有越狱
 Author: iosdump
 Name: TrollCM
 
+Package: com.iosdump.trollcmtweak
+Version: 1.1.8
+Architecture: iphoneos-arm64e
+Maintainer: iosdump
+Installed-Size: 476
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.iosdump.trollcmtweak_1.1.8_iphoneos-arm64e.deb
+Size: 56602
+MD5sum: 9f68cfad57f38150cc80bb59aa77a761
+SHA1: 9ad6d2812031ff005eba167e66c8e913f8de86b7
+SHA256: 444dbfca89caed3817fae04a36fb1c4dbec5bafa5753218e61d37dc161aea063
+Section: Tweaks
+Description: 显示屏幕触摸轨迹，支持iOS14-17所有越狱
+Author: iosdump
+Name: TrollCM
+
+Package: com.iosdump.ysxj
+Version: 5.2.0-16
+Architecture: iphoneos-arm64e
+Maintainer: iosdump
+Installed-Size: 588
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.axs.yincamera
+Replaces: com.axs.yincamera
+Filename: ./debs/com.iosdump.ysxj_5.2.0-16_iphoneos-arm64e.deb
+Size: 105496
+MD5sum: 45e63b75a38b8e9081a23f5566d4d9e5
+SHA1: 2edcc3c8126fe52a2fe1c78a412dc7e7b2485e08
+SHA256: 43e81bb21b1e5dd412291a0112a39d16083389941a52eb315c93a14873e37c84
+Section: iosdump-Tweaks
+Description: 摄隐 - 隐私相机/锁屏静默录像插件。
+ * 支持音量键开始/停止录像（触发方式、时长可自定义）
+ * 支持录像中切换前后摄像头
+ * 内置多场景振动反馈，可保存到系统相册或指定文件夹
+ * 支持系统url深链接：
+ * 总开关：prefs:root=camera_toggle
+ * 拍照：prefs:root=camera_photo
+ * 录像：prefs:root=camera_video
+ * 切摄像头：prefs:root=camera_switch
+Author: iosdump
+Icon: file:///Library/PreferenceBundles/AxsYinCameraPrefs.bundle/icon@2x.png
+Name: 隐私相机
+
+Package: com.iosdump.ysxj
+Version: 5.2.0-16
+Architecture: iphoneos-arm64
+Maintainer: iosdump
+Installed-Size: 588
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.axs.yincamera
+Replaces: com.axs.yincamera
+Filename: ./debs/com.iosdump.ysxj_5.2.0-16_iphoneos-arm64.deb
+Size: 105560
+MD5sum: df08b7df2ffaffc50d584f3c3c545dcd
+SHA1: 65d559bc4e36db002e1ec9a9f25bb7d9c15f8272
+SHA256: 98fb554ecb46460af13097be2815b8bdf49e3ee1b8b9a2e5b39d671025bbd91a
+Section: iosdump-Tweaks
+Description: 摄隐 - 隐私相机/锁屏静默录像插件。
+ * 支持音量键开始/停止录像（触发方式、时长可自定义）
+ * 支持录像中切换前后摄像头
+ * 内置多场景振动反馈，可保存到系统相册或指定文件夹
+ * 支持系统url深链接：
+ * 总开关：prefs:root=camera_toggle
+ * 拍照：prefs:root=camera_photo
+ * 录像：prefs:root=camera_video
+ * 切摄像头：prefs:root=camera_switch
+Author: iosdump
+Icon: file:///var/jb/Library/PreferenceBundles/AxsYinCameraPrefs.bundle/icon@2x.png
+Name: 隐私相机
+
 Package: com.iosdump.zone
 Version: 0.0.8
 Architecture: iphoneos-arm64e
@@ -5028,22 +5082,6 @@ Size: 129230
 MD5sum: 280450961fb44da6980a3154d1370504
 SHA1: b28fe6c85e7c4a02eb2b1129611ed000ea6a0bb4
 SHA256: b79a8fca79d3a51516dc6fa35d011a863c0a711edd79b4eb3ee6e73d17974b8b
-Section: Tweaks
-Description: Zone 插件用于设置.tendies交互壁纸/视频壁纸 支持iOS14-17
-Author: iosdump
-Name: Zone
-
-Package: com.iosdump.zone
-Version: 0.0.8
-Architecture: iphoneos-arm
-Maintainer: iosdump
-Installed-Size: 664
-Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.zone_0.0.8_iphoneos-arm.deb
-Size: 129766
-MD5sum: 958193c3bc4b87f9de5c6e865822c944
-SHA1: d75ebb06b3c23d33439164d616e168534ba434e7
-SHA256: a1759b2feb9dea11dd072e4c4766ac30782cda34a252277cd7056a03bc7d836c
 Section: Tweaks
 Description: Zone 插件用于设置.tendies交互壁纸/视频壁纸 支持iOS14-17
 Author: iosdump
@@ -5066,16 +5104,16 @@ Author: iosdump
 Name: Zone
 
 Package: com.iosdump.zone
-Version: 0.0.9
-Architecture: iphoneos-arm64e
+Version: 0.0.8
+Architecture: iphoneos-arm
 Maintainer: iosdump
-Installed-Size: 668
+Installed-Size: 664
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.zone_0.0.9_iphoneos-arm64e.deb
-Size: 134454
-MD5sum: 308962ef8b5f6a3306a341c6d7c15cdf
-SHA1: ccf826011e119fe6351827ecb924a434dcd7217e
-SHA256: dae8a47919a390c198cf315feaffeec5bdb030e47c7465d9ed99ac0e87d39a88
+Filename: ./debs/com.iosdump.zone_0.0.8_iphoneos-arm.deb
+Size: 129766
+MD5sum: 958193c3bc4b87f9de5c6e865822c944
+SHA1: d75ebb06b3c23d33439164d616e168534ba434e7
+SHA256: a1759b2feb9dea11dd072e4c4766ac30782cda34a252277cd7056a03bc7d836c
 Section: Tweaks
 Description: Zone 插件用于设置.tendies交互壁纸/视频壁纸 支持iOS14-17
 Author: iosdump
@@ -5114,16 +5152,16 @@ Author: iosdump
 Name: Zone
 
 Package: com.iosdump.zone
-Version: 1.0.1
-Architecture: iphoneos-arm
+Version: 0.0.9
+Architecture: iphoneos-arm64e
 Maintainer: iosdump
-Installed-Size: 932
-Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
-Filename: ./debs/com.iosdump.zone_1.0.1_iphoneos-arm.deb
-Size: 153836
-MD5sum: c2ef4c0a64b4c23724718edb47bd58fb
-SHA1: b54f6078d39566cea5ffffb3592142789afe139b
-SHA256: 175e7bb760b0c051abcebbca7864f61cc970930a25dc1eb560ee814697f22f7f
+Installed-Size: 668
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.iosdump.zone_0.0.9_iphoneos-arm64e.deb
+Size: 134454
+MD5sum: 308962ef8b5f6a3306a341c6d7c15cdf
+SHA1: ccf826011e119fe6351827ecb924a434dcd7217e
+SHA256: dae8a47919a390c198cf315feaffeec5bdb030e47c7465d9ed99ac0e87d39a88
 Section: Tweaks
 Description: Zone 插件用于设置.tendies交互壁纸/视频壁纸 支持iOS14-17
 Author: iosdump
@@ -5162,16 +5200,16 @@ Author: iosdump
 Name: Zone
 
 Package: com.iosdump.zone
-Version: 1.1.0
+Version: 1.0.1
 Architecture: iphoneos-arm
 Maintainer: iosdump
-Installed-Size: 984
-Depends: mobilesubstrate, preferenceloader, unzip, com.opa334.ccsupport
-Filename: ./debs/com.iosdump.zone_1.1.0_iphoneos-arm.deb
-Size: 169258
-MD5sum: c91f42614283b34ae30fdef6924a8962
-SHA1: 4cf6301501c05a376f64745a77cf870c6fd64645
-SHA256: 262b767a35c8cae768c6b4404acc2cf3ba54aafeae083662b9087f295268efe4
+Installed-Size: 932
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Filename: ./debs/com.iosdump.zone_1.0.1_iphoneos-arm.deb
+Size: 153836
+MD5sum: c2ef4c0a64b4c23724718edb47bd58fb
+SHA1: b54f6078d39566cea5ffffb3592142789afe139b
+SHA256: 175e7bb760b0c051abcebbca7864f61cc970930a25dc1eb560ee814697f22f7f
 Section: Tweaks
 Description: Zone 插件用于设置.tendies交互壁纸/视频壁纸 支持iOS14-17
 Author: iosdump
@@ -5210,6 +5248,22 @@ Author: iosdump
 Name: Zone
 
 Package: com.iosdump.zone
+Version: 1.1.0
+Architecture: iphoneos-arm
+Maintainer: iosdump
+Installed-Size: 984
+Depends: mobilesubstrate, preferenceloader, unzip, com.opa334.ccsupport
+Filename: ./debs/com.iosdump.zone_1.1.0_iphoneos-arm.deb
+Size: 169258
+MD5sum: c91f42614283b34ae30fdef6924a8962
+SHA1: 4cf6301501c05a376f64745a77cf870c6fd64645
+SHA256: 262b767a35c8cae768c6b4404acc2cf3ba54aafeae083662b9087f295268efe4
+Section: Tweaks
+Description: Zone 插件用于设置.tendies交互壁纸/视频壁纸 支持iOS14-17
+Author: iosdump
+Name: Zone
+
+Package: com.iosdump.zone
 Version: 1.3.0
 Architecture: iphoneos-arm64e
 Maintainer: iosdump
@@ -5220,22 +5274,6 @@ Size: 166790
 MD5sum: f2f1959e9b56a48b9dc888697305cbfb
 SHA1: 0a4d4875b6b9c92b21d2a83ee6ab4d5bcd1bbb4b
 SHA256: 9308d9f3ed371702d4493f2114f4badf0c1a157aac30e693a3ac1997c8f17130
-Section: Tweaks
-Description: Zone 插件用于设置.tendies交互壁纸/视频壁纸 支持iOS14-17
-Author: iosdump
-Name: Zone
-
-Package: com.iosdump.zone
-Version: 1.3.0
-Architecture: iphoneos-arm
-Maintainer: iosdump
-Installed-Size: 984
-Depends: mobilesubstrate, preferenceloader, unzip, com.opa334.ccsupport
-Filename: ./debs/com.iosdump.zone_1.3.0_iphoneos-arm.deb
-Size: 169402
-MD5sum: 579c83dd3640767015b4ab4f21d2297b
-SHA1: 95b7e32e66e6a4befc1197b3655a6e8097e703f4
-SHA256: ad569b15a3f5577b0509b7ae12ac46887a409d7d7c751abff5da5d26f735d6cb
 Section: Tweaks
 Description: Zone 插件用于设置.tendies交互壁纸/视频壁纸 支持iOS14-17
 Author: iosdump
@@ -5258,16 +5296,16 @@ Author: iosdump
 Name: Zone
 
 Package: com.iosdump.zone
-Version: 2.0.0
-Architecture: iphoneos-arm64
+Version: 1.3.0
+Architecture: iphoneos-arm
 Maintainer: iosdump
-Installed-Size: 1148
+Installed-Size: 984
 Depends: mobilesubstrate, preferenceloader, unzip, com.opa334.ccsupport
-Filename: ./debs/com.iosdump.zone_2.0.0_iphoneos-arm64.deb
-Size: 208194
-MD5sum: 94e4201e679b08a626a9c1d8611c7804
-SHA1: 7382bdd032f26a95ebbb338611105b6c5a2bc792
-SHA256: f49936dc51e4645fdbcc25ba2acfb3bbbda933c3bb52389cc62c05d944a0ff52
+Filename: ./debs/com.iosdump.zone_1.3.0_iphoneos-arm.deb
+Size: 169402
+MD5sum: 579c83dd3640767015b4ab4f21d2297b
+SHA1: 95b7e32e66e6a4befc1197b3655a6e8097e703f4
+SHA256: ad569b15a3f5577b0509b7ae12ac46887a409d7d7c751abff5da5d26f735d6cb
 Section: Tweaks
 Description: Zone 插件用于设置.tendies交互壁纸/视频壁纸 支持iOS14-17
 Author: iosdump
@@ -5300,6 +5338,22 @@ Size: 206022
 MD5sum: 25a7523ede8066dfb3a933faf88b1261
 SHA1: 54f65875274b9d24b4c1dff2d406ea2154d8be0c
 SHA256: 4d138dee32ff1ddc0052c01d159db01391f52de9aca480ebfaabcf8393fadbe4
+Section: Tweaks
+Description: Zone 插件用于设置.tendies交互壁纸/视频壁纸 支持iOS14-17
+Author: iosdump
+Name: Zone
+
+Package: com.iosdump.zone
+Version: 2.0.0
+Architecture: iphoneos-arm64
+Maintainer: iosdump
+Installed-Size: 1148
+Depends: mobilesubstrate, preferenceloader, unzip, com.opa334.ccsupport
+Filename: ./debs/com.iosdump.zone_2.0.0_iphoneos-arm64.deb
+Size: 208194
+MD5sum: 94e4201e679b08a626a9c1d8611c7804
+SHA1: 7382bdd032f26a95ebbb338611105b6c5a2bc792
+SHA256: f49936dc51e4645fdbcc25ba2acfb3bbbda933c3bb52389cc62c05d944a0ff52
 Section: Tweaks
 Description: Zone 插件用于设置.tendies交互壁纸/视频壁纸 支持iOS14-17
 Author: iosdump
@@ -5355,21 +5409,6 @@ Name: Zone
 
 Package: com.opa334.trollstorelite
 Version: 2.1.1
-Architecture: iphoneos-arm64e
-Maintainer: opa334
-Installed-Size: 11424
-Filename: ./debs/TrollStoreLite_2.1.1_RootHide_iphoneos-arm64e.deb
-Size: 3685026
-MD5sum: 9d99f92ae744d4220e303bb8e6aed41f
-SHA1: 906cd9caaf8c5a88e723d3171077ad179db59233
-SHA256: 13665cdbd99c60597a25ffae6a72aa6f9a0c9f73a727d50818d697a31e4e23b2
-Section: Applications
-Description: A modified TrollStore by iosdump for jailbroken iOS
-Author: opa334&iosdump
-Name: TrollStore Lite (RootHide)
-
-Package: com.opa334.trollstorelite
-Version: 2.1.1
 Architecture: iphoneos-arm64
 Maintainer: opa334
 Installed-Size: 11424
@@ -5382,6 +5421,21 @@ Section: Applications
 Description: A modified TrollStore by iosdump for jailbroken iOS
 Author: opa334&iosdump
 Name: TrollStore Lite
+
+Package: com.opa334.trollstorelite
+Version: 2.1.1
+Architecture: iphoneos-arm64e
+Maintainer: opa334
+Installed-Size: 11424
+Filename: ./debs/TrollStoreLite_2.1.1_RootHide_iphoneos-arm64e.deb
+Size: 3685026
+MD5sum: 9d99f92ae744d4220e303bb8e6aed41f
+SHA1: 906cd9caaf8c5a88e723d3171077ad179db59233
+SHA256: 13665cdbd99c60597a25ffae6a72aa6f9a0c9f73a727d50818d697a31e4e23b2
+Section: Applications
+Description: A modified TrollStore by iosdump for jailbroken iOS
+Author: opa334&iosdump
+Name: TrollStore Lite (RootHide)
 
 Package: com.opa334.trollstorelite
 Version: 2.1.1-2
@@ -5415,6 +5469,22 @@ Name: TrollStore Lite
 
 Package: com.subdiox.storeswitcher2
 Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: iosdump
+Installed-Size: 216
+Depends: firmware (>= 11), mobilesubstrate
+Filename: ./debs/com.subdiox.storeswitcher2_1.0.1_iphoneos-arm64.deb
+Size: 22860
+MD5sum: c1c74bcdb70a422b7ded0d1c26f25459
+SHA1: 7b02f5c0331389bebd440d2996684ae90d8f80a8
+SHA256: 3a07ed55194913121f5bb0ff27703d9fa86e06972b3f012ea8e813104a6eace6
+Section: Tweaks
+Description: Adds a button to switch account in App Store account page on iOS 11+.
+Author: subdiox
+Name: StoreSwitcher 2
+
+Package: com.subdiox.storeswitcher2
+Version: 1.0.1
 Architecture: iphoneos-arm
 Maintainer: iosdump
 Installed-Size: 216
@@ -5441,22 +5511,6 @@ Size: 32028
 MD5sum: c988173b8b56d9c8c57cbbf01c5279d1
 SHA1: ddd6e80dde072cc93b06baa349d5d8f081467123
 SHA256: 10c804442810e40fdcf89c9ea7ffcdd88428ae92461048db56ca906a706bb67b
-Section: Tweaks
-Description: Adds a button to switch account in App Store account page on iOS 11+.
-Author: subdiox
-Name: StoreSwitcher 2
-
-Package: com.subdiox.storeswitcher2
-Version: 1.0.1
-Architecture: iphoneos-arm64
-Maintainer: iosdump
-Installed-Size: 216
-Depends: firmware (>= 11), mobilesubstrate
-Filename: ./debs/com.subdiox.storeswitcher2_1.0.1_iphoneos-arm64.deb
-Size: 22860
-MD5sum: c1c74bcdb70a422b7ded0d1c26f25459
-SHA1: 7b02f5c0331389bebd440d2996684ae90d8f80a8
-SHA256: 3a07ed55194913121f5bb0ff27703d9fa86e06972b3f012ea8e813104a6eace6
 Section: Tweaks
 Description: Adds a button to switch account in App Store account page on iOS 11+.
 Author: subdiox
